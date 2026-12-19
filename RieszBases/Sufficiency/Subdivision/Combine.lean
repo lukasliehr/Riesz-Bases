@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Cost
+module
+
+public import RieszBases.Sufficiency.Subdivision.Cost
+
+@[expose] public section
 
 /-!
 # Combining the parent subdivisions

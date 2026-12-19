@@ -1,7 +1,11 @@
-import RieszBases.Sufficiency.Relations.BaseChange
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
-import Mathlib.Algebra.Polynomial.Inductions
+module
+
+public import RieszBases.Sufficiency.Relations.BaseChange
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
+public import Mathlib.Algebra.Polynomial.Inductions
+
+@[expose] public section
 
 /-!
 # Division by a polynomial with a transcendental parameter

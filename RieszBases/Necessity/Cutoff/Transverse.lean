@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.ProductTests
-import RieszBases.Necessity.Cutoff.Motion
+module
+
+public import RieszBases.Necessity.Cutoff.ProductTests
+public import RieszBases.Necessity.Cutoff.Motion
+
+@[expose] public section
 
 /-!
 # Transverse smallness in the suspension

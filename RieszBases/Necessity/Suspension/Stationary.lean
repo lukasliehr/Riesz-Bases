@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Mode
-import RieszBases.Necessity.TwistedTest
+module
+
+public import RieszBases.Necessity.Suspension.Mode
+public import RieszBases.Necessity.TwistedTest
+
+@[expose] public section
 
 /-!
 # Stationary projection bound for a normalized ridge

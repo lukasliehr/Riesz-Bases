@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Relations.Parameter
-import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+module
+
+public import RieszBases.Sufficiency.Relations.Parameter
+public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
+
+@[expose] public section
 
 /-!
 # Generic linear combinations in a Laurent ring

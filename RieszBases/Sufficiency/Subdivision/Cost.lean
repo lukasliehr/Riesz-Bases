@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Remainder
-import RieszBases.Sufficiency.Cuts.Boxes
+module
+
+public import RieszBases.Sufficiency.Subdivision.Remainder
+public import RieszBases.Sufficiency.Cuts.Boxes
+
+@[expose] public section
 
 /-!
 # Cost of the subdivision of one parent box

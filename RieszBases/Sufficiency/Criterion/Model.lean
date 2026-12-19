@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Stage
-import RieszBases.Sufficiency.Criterion.Tensor
+module
+
+public import RieszBases.Sufficiency.Criterion.Stage
+public import RieszBases.Sufficiency.Criterion.Tensor
+
+@[expose] public section
 
 /-!
 # The sampling isomorphism in synthesis coordinates

@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Exponential
-import RieszBases.Toolkit.LpTwist
-import RieszBases.Spectral.Model
+module
+
+public import RieszBases.Sufficiency.Exponential
+public import RieszBases.Toolkit.LpTwist
+public import RieszBases.Spectral.Model
+
+@[expose] public section
 
 /-!
 # Bounded frequency directions

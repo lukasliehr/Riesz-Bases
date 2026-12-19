@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Mode
+module
+
+public import RieszBases.Necessity.Suspension.Mode
+
+@[expose] public section
 
 /-!
 # Multiplication model for the suspension

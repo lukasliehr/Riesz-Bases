@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Facets
+module
+
+public import RieszBases.Sufficiency.Geometry.Facets
+
+@[expose] public section
 
 /-!
 # Translating the polytope to its center

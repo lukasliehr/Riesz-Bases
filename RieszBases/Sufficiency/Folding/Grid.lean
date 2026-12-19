@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Folding.Cube
-import RieszBases.Sufficiency.Folding.Induction
+module
+
+public import RieszBases.Sufficiency.Folding.Cube
+public import RieszBases.Sufficiency.Folding.Induction
+
+@[expose] public section
 
 /-!
 # Dimension induction on a common rectangular grid

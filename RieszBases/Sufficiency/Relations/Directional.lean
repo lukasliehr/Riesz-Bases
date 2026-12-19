@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Weighted
+module
+
+public import RieszBases.Sufficiency.Relations.Weighted
+
+@[expose] public section
 
 /-!
 # Directional division for Laurent polynomials

@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Cutoff.CornerWords
-import RieszBases.Necessity.Cutoff.Ball
-import RieszBases.Necessity.Suspension.TailFlow
+module
+
+public import RieszBases.Necessity.Cutoff.CornerWords
+public import RieszBases.Necessity.Cutoff.Ball
+public import RieszBases.Necessity.Suspension.TailFlow
+
+@[expose] public section
 
 /-!
 # Compatibility of all the spectral directions in the suspension

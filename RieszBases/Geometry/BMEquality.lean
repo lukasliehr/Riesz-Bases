@@ -1,4 +1,8 @@
-import RieszBases.Geometry.BrunnMinkowski
+module
+
+public import RieszBases.Geometry.BrunnMinkowski
+
+@[expose] public section
 
 /-!
 # Equality in the Brunn–Minkowski inequality

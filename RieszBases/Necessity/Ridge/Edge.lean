@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Layout
+module
+
+public import RieszBases.Necessity.Ridge.Layout
+
+@[expose] public section
 
 /-!
 # Projections of the two faces and their endpoints

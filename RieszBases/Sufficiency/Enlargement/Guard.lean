@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Staircase
+module
+
+public import RieszBases.Sufficiency.Enlargement.Staircase
+
+@[expose] public section
 
 /-!
 # Testing one enlarged box

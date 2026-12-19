@@ -1,4 +1,8 @@
-import RieszBases.Defs
+module
+
+public import RieszBases.Defs
+
+@[expose] public section
 
 /-!
 # Basic facts about exponentials and Riesz bases of exponentials

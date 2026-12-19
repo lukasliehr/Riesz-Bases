@@ -1,5 +1,9 @@
-import RieszBases.Toolkit.PaleyWiener
-import RieszBases.Transfer
+module
+
+public import RieszBases.Toolkit.PaleyWiener
+public import RieszBases.Transfer
+
+@[expose] public section
 
 /-!
 # Normalization of a Riesz basis to integer frequencies

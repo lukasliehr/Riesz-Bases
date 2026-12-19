@@ -1,7 +1,11 @@
-import RieszBases.Necessity.Elementary
-import RieszBases.Necessity.FaceGeometry
-import RieszBases.Necessity.Stationary
-import RieszBases.Toolkit.Exchange
+module
+
+public import RieszBases.Necessity.Elementary
+public import RieszBases.Necessity.FaceGeometry
+public import RieszBases.Necessity.Stationary
+public import RieszBases.Toolkit.Exchange
+
+@[expose] public section
 
 /-!
 # Opposite faces of a convex body with a Riesz basis have equal area

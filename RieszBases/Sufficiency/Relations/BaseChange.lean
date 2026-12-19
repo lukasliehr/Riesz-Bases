@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Relations.Euler
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import RieszBases.Sufficiency.Relations.Euler
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
 
 /-!
 # Scalar extension of the bounded kernel and its jets

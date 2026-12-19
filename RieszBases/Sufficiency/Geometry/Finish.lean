@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Enlargement.Assembly
-import RieszBases.Sufficiency.GraphRun.Law
+module
+
+public import RieszBases.Sufficiency.Enlargement.Assembly
+public import RieszBases.Sufficiency.GraphRun.Law
+
+@[expose] public section
 
 /-!
 # Choosing the budgets and composing the two runs

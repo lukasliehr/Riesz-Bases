@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Cuts
-import RieszBases.Necessity.Suspension.Tail
+module
+
+public import RieszBases.Necessity.Suspension.Cuts
+public import RieszBases.Necessity.Suspension.Tail
+
+@[expose] public section
 
 /-!
 # Scalar measures for the joint spectral model

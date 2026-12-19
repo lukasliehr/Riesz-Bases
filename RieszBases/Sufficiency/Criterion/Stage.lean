@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Patterns
-import RieszBases.Sufficiency.Criterion.Prefix
+module
+
+public import RieszBases.Sufficiency.Criterion.Patterns
+public import RieszBases.Sufficiency.Criterion.Prefix
+
+@[expose] public section
 
 /-!
 # A finite set of rows for the synthesis model

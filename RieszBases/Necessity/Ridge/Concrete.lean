@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Ridge.Reduce
-import RieszBases.Necessity.Cutoff.CornerWords
+module
+
+public import RieszBases.Necessity.Ridge.Reduce
+public import RieszBases.Necessity.Cutoff.CornerWords
+
+@[expose] public section
 
 /-!
 # The concrete corner algebra for the normalized construction

@@ -1,5 +1,9 @@
-import RieszBases.Geometry.MinkowskiSlab
-import RieszBases.Defs
+module
+
+public import RieszBases.Geometry.MinkowskiSlab
+public import RieszBases.Defs
+
+@[expose] public section
 
 /-!
 # Minkowski uniqueness for opposite faces

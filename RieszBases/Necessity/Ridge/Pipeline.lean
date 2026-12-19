@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Edge
+module
+
+public import RieszBases.Necessity.Ridge.Edge
+
+@[expose] public section
 
 /-!
 # From a normalized layout to the four columns

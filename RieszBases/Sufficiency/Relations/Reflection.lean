@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.FourierJet
+module
+
+public import RieszBases.Sufficiency.Relations.FourierJet
+
+@[expose] public section
 
 /-!
 # Real directions for the two conjugate Laurent polynomials

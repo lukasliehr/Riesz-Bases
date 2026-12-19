@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Weights
+module
+
+public import RieszBases.Sufficiency.Relations.Weights
+
+@[expose] public section
 
 /-!
 # Algebraic part of the frequency patch (Proposition 3.1)

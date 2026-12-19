@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Lift
+module
+
+public import RieszBases.Sufficiency.Subdivision.Lift
+
+@[expose] public section
 
 /-!
 # Projection of a face and the old covering

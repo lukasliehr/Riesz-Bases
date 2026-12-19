@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Defs
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Defs
+
+@[expose] public section
 
 /-!
 # Concatenating nested families of tiles

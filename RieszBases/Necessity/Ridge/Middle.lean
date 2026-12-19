@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Window
+module
+
+public import RieszBases.Necessity.Ridge.Window
+
+@[expose] public section
 
 /-!
 # Comparing the middle projections

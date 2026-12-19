@@ -1,4 +1,8 @@
-import RieszBases.Geometry.Sections
+module
+
+public import RieszBases.Geometry.Sections
+
+@[expose] public section
 
 /-!
 # Convex bodies and their sections

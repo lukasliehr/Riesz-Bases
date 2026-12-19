@@ -1,4 +1,8 @@
-import RieszBases.Spectral.Calculus
+module
+
+public import RieszBases.Spectral.Calculus
+
+@[expose] public section
 
 /-!
 # Uniqueness of spectral measures and consequences

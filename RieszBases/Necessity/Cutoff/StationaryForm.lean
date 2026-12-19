@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Average
-import RieszBases.Necessity.Cutoff.Flow
+module
+
+public import RieszBases.Necessity.Cutoff.Average
+public import RieszBases.Necessity.Cutoff.Flow
+
+@[expose] public section
 
 /-!
 # The limit form of a stationary test

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Piece
+module
+
+public import RieszBases.Sufficiency.Enlargement.Piece
+
+@[expose] public section
 
 /-!
 # Backward choice of displacement representatives

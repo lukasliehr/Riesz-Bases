@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Grid
+module
+
+public import RieszBases.Necessity.Cutoff.Grid
+
+@[expose] public section
 
 /-!
 # Scalar convergence of the sampled cutoff

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Centers
+module
+
+public import RieszBases.Sufficiency.Geometry.Centers
+
+@[expose] public section
 
 /-!
 # Protecting two exponent sites inside each coordinate facet

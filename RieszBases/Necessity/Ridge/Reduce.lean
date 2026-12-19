@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Ridge.Extrema
-import RieszBases.Necessity.Ridge.Pipeline
-import RieszBases.Necessity.Ridge.Rotation
+module
+
+public import RieszBases.Necessity.Ridge.Extrema
+public import RieszBases.Necessity.Ridge.Pipeline
+public import RieszBases.Necessity.Ridge.Rotation
+
+@[expose] public section
 
 /-!
 # Reduction of the facet problem to transverse smallness

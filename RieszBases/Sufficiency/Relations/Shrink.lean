@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Division
+module
+
+public import RieszBases.Sufficiency.Relations.Division
+
+@[expose] public section
 
 /-!
 # Shrinking the two multiplier supports (Proposition 3.1, Step 5)

@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Grid
+module
+
+public import RieszBases.Necessity.Cutoff.Grid
+
+@[expose] public section
 
 /-!
 # Vector-valued sampling and projection

@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Suspension.Elementary
-import RieszBases.Necessity.Suspension.Intertwine
-import RieszBases.Necessity.Suspension.Average
+module
+
+public import RieszBases.Necessity.Suspension.Elementary
+public import RieszBases.Necessity.Suspension.Intertwine
+public import RieszBases.Necessity.Suspension.Average
+
+@[expose] public section
 
 /-!
 # Null sets and tail projection norms

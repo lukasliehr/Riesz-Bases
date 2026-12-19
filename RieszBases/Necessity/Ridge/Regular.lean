@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Limit
+module
+
+public import RieszBases.Necessity.Ridge.Limit
+
+@[expose] public section
 
 /-!
 # Active inequalities on regular tail slices

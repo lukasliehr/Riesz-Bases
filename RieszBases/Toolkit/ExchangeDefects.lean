@@ -1,5 +1,9 @@
-import RieszBases.Toolkit.Cancellation
-import RieszBases.Toolkit.Exchange
+module
+
+public import RieszBases.Toolkit.Cancellation
+public import RieszBases.Toolkit.Exchange
+
+@[expose] public section
 
 /-!
 # From a pair of boundary exchanges to the finite trace identity

@@ -1,6 +1,10 @@
-import RieszBases.Necessity.RidgeBalance
-import RieszBases.Necessity.Suspension.Columns
-import RieszBases.Necessity.Suspension.Sides
+module
+
+public import RieszBases.Necessity.RidgeBalance
+public import RieszBases.Necessity.Suspension.Columns
+public import RieszBases.Necessity.Suspension.Sides
+
+@[expose] public section
 
 /-!
 # Assembling the single-phase ridge comparison

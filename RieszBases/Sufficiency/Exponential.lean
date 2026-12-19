@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Synthesis
+module
+
+public import RieszBases.Sufficiency.Synthesis
+
+@[expose] public section
 
 /-!
 # Taylor expansion of a columnwise exponential perturbation

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Faces
-import RieszBases.Geometry.Minkowski
+module
+
+public import RieszBases.Necessity.Faces
+public import RieszBases.Geometry.Minkowski
+
+@[expose] public section
 
 /-!
 # Proposition 9.3: central symmetry

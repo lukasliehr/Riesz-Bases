@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Sampling
+module
+
+public import RieszBases.Sufficiency.Criterion.Sampling
+
+@[expose] public section
 
 /-!
 # Lattice fibres over the half-open cell

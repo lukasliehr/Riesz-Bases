@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.KrylovBogolyubov
+module
+
+public import RieszBases.Toolkit.KrylovBogolyubov
+
+@[expose] public section
 
 /-!
 # The hull of a frequency set

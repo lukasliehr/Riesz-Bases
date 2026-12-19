@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Resolver
+module
+
+public import RieszBases.Sufficiency.Criterion.Resolver
+
+@[expose] public section
 
 /-!
 # Dual coordinate equations for the physical synthesis map

@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Relations.Coefficients
-import RieszBases.Sufficiency.Relations.TangentSpace
-import RieszBases.Sufficiency.Criterion.Patch
+module
+
+public import RieszBases.Sufficiency.Relations.Coefficients
+public import RieszBases.Sufficiency.Relations.TangentSpace
+public import RieszBases.Sufficiency.Criterion.Patch
+
+@[expose] public section
 
 /-!
 # Laurent evaluation and its differential on the frequency space

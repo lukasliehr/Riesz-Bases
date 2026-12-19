@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Relations.Directional
-import Mathlib.Algebra.MonoidAlgebra.Basic
+module
+
+public import RieszBases.Sufficiency.Relations.Directional
+public import Mathlib.Algebra.MonoidAlgebra.Basic
+
+@[expose] public section
 
 /-!
 # Setting a Laurent variable to one

@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.RunPlan
-import RieszBases.Sufficiency.Geometry.Brick
+module
+
+public import RieszBases.Sufficiency.Geometry.RunPlan
+public import RieszBases.Sufficiency.Geometry.Brick
+
+@[expose] public section
 
 /-!
 # Resetting the remainder to a smaller centered box

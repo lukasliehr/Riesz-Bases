@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Grid
+module
+
+public import RieszBases.Sufficiency.Folding.Grid
+
+@[expose] public section
 
 /-!
 # Dilate the cube and its integer frequencies

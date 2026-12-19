@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Ready
+module
+
+public import RieszBases.Sufficiency.Cuts.Ready
+
+@[expose] public section
 
 /-!
 # Admissibility after preparing the test sites

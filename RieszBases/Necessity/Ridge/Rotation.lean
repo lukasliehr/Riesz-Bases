@@ -1,4 +1,8 @@
-import RieszBases.Necessity.FacetReduction
+module
+
+public import RieszBases.Necessity.FacetReduction
+
+@[expose] public section
 
 /-!
 # Normalizing the top section and its transverse direction

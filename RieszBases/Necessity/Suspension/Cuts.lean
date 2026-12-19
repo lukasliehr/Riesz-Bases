@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Intertwine
-import RieszBases.Necessity.Cutoff.Flow
+module
+
+public import RieszBases.Necessity.Suspension.Intertwine
+public import RieszBases.Necessity.Cutoff.Flow
+
+@[expose] public section
 
 /-!
 # Projections on the product realization

@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Partition
-import RieszBases.Sufficiency.Subdivision.Projection
+module
+
+public import RieszBases.Sufficiency.Subdivision.Partition
+public import RieszBases.Sufficiency.Subdivision.Projection
+
+@[expose] public section
 
 /-!
 # Uncovered cells above a face

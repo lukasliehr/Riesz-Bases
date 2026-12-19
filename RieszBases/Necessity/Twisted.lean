@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Fiber
-import RieszBases.Spectral.Uniqueness
-import RieszBases.Toolkit.LpTwist
+module
+
+public import RieszBases.Necessity.Fiber
+public import RieszBases.Spectral.Uniqueness
+public import RieszBases.Toolkit.LpTwist
+
+@[expose] public section
 
 /-!
 # The twisted representation on `ℓ²(ℤ^n; L²(ν))`

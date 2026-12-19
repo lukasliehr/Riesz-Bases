@@ -1,10 +1,14 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Riesz sequences, Bessel families and frames in Hilbert spaces
 
 For a family `f : ι → H` in a complex Hilbert space we use finite-sum Riesz bounds
-(`UpperRiesz`, `LowerRiesz`), as in `Showcase.lean`. From an upper bound we get the Bessel
+(`UpperRiesz`, `LowerRiesz`), as in `Challenge.lean`. From an upper bound we get the Bessel
 inequality and the analysis operator `x ↦ (⟪f i, x⟫)ᵢ ∈ ℓ²(ι)`; from a lower bound and dense
 span we get the lower frame bound; a lower frame bound gives dense span.
 -/

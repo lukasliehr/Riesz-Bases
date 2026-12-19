@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.GraphSplit.Cost
-import RieszBases.Sufficiency.GraphSplit.Band
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Cost
+public import RieszBases.Sufficiency.GraphSplit.Band
+
+@[expose] public section
 
 /-!
 # Tangential slices and balanced displacements

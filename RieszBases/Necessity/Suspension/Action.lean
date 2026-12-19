@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Carry
-import RieszBases.Necessity.Suspension.Stationary
+module
+
+public import RieszBases.Necessity.Suspension.Carry
+public import RieszBases.Necessity.Suspension.Stationary
+
+@[expose] public section
 
 /-!
 # The measure-preserving suspension action on the square times the hull

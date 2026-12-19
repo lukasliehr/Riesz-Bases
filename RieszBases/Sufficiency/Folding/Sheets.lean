@@ -1,4 +1,8 @@
-import RieszBases.RieszFamily
+module
+
+public import RieszBases.RieszFamily
+
+@[expose] public section
 
 /-!
 # Rescaling the sheets of an integer fold

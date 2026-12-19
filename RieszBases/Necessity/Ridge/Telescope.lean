@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Ridge.Pair
-import RieszBases.Necessity.Cutoff.Small
-import RieszBases.Necessity.Suspension.Word
+module
+
+public import RieszBases.Necessity.Ridge.Pair
+public import RieszBases.Necessity.Cutoff.Small
+public import RieszBases.Necessity.Suspension.Word
+
+@[expose] public section
 
 /-!
 # Comparing simultaneous polar exchanges

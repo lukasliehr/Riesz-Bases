@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Arcs
+module
+
+public import RieszBases.Sufficiency.Folding.Arcs
+
+@[expose] public section
 
 /-!
 # Coherent systems when the first fibres are single arcs

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Core
+module
+
+public import RieszBases.Sufficiency.Relations.Core
+
+@[expose] public section
 
 /-!
 # Two protected sites per signed coordinate

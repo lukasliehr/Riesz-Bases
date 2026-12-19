@@ -1,4 +1,13 @@
+module
+
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.Convex.Exposed
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 import RieszBases
+
+@[expose] public section
 
 open MeasureTheory Submodule
 open scoped InnerProductSpace Real

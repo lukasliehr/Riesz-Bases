@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Refine
+module
+
+public import RieszBases.Sufficiency.Geometry.Refine
+
+@[expose] public section
 
 /-!
 # Assembling translated cells

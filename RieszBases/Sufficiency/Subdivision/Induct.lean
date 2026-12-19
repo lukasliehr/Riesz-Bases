@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Process
+module
+
+public import RieszBases.Sufficiency.Subdivision.Process
+
+@[expose] public section
 
 /-!
 # Induction over the active sets of a single parent

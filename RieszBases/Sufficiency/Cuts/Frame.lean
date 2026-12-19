@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Trace
+module
+
+public import RieszBases.Sufficiency.Cuts.Trace
+
+@[expose] public section
 
 /-!
 # Signed coordinates, boxes and writable sites

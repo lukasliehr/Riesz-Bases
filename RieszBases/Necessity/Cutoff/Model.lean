@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Grid
-import RieszBases.Spectral.Calculus
+module
+
+public import RieszBases.Necessity.Cutoff.Grid
+public import RieszBases.Spectral.Calculus
+
+@[expose] public section
 
 /-!
 # Scalar multipliers in the suspended spectral coordinates

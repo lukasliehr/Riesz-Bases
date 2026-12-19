@@ -1,5 +1,9 @@
-import RieszBases.Necessity.FacetReduction
-import RieszBases.Toolkit.ExchangeDefects
+module
+
+public import RieszBases.Necessity.FacetReduction
+public import RieszBases.Toolkit.ExchangeDefects
+
+@[expose] public section
 
 /-!
 # Single-phase comparison in Proposition 11.3

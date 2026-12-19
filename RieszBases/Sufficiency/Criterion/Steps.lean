@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Patch
-import RieszBases.Sufficiency.Folding.Rectangular
+module
+
+public import RieszBases.Sufficiency.Criterion.Patch
+public import RieszBases.Sufficiency.Folding.Rectangular
+
+@[expose] public section
 
 /-!
 # Admissible lists for the folding criterion

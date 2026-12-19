@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Faces
-import RieszBases.Toolkit.ProjectionLift
+module
+
+public import RieszBases.Necessity.Faces
+public import RieszBases.Toolkit.ProjectionLift
+
+@[expose] public section
 
 /-!
 # Lattice phases for the two-dimensional suspension
@@ -59,11 +63,11 @@ variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
   [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
   (R : UnitaryRepZd (n + 2) H)
 
-private def phaseComp (u : E^2) (j : ℕ) :=
+def phaseComp (u : E^2) (j : ℕ) :=
   mulL2 (R.modelMeasure j) (fun θ => e u (front θ)) ((measurable_e u).comp measurable_front)
     1 (fun _ => (norm_e _ _).le)
 
-private theorem phaseComp_le (u : E^2) (j : ℕ) (f : Lp ℂ 2 (R.modelMeasure j)) :
+theorem phaseComp_le (u : E^2) (j : ℕ) (f : Lp ℂ 2 (R.modelMeasure j)) :
     ‖phaseComp R u j f‖ ≤ ‖f‖ := by
   refine Lp.norm_le_norm_of_ae_le ?_
   unfold phaseComp

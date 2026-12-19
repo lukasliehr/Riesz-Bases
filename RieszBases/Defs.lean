@@ -1,10 +1,14 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Definitions
 
 The definitions used throughout the proof are in the namespace `RieszBases`.
-The reader-facing formulation in `Showcase_WithProofs.lean` unpacks the
+The reader-facing formulation in `Solution.lean` unpacks the
 Riesz inequalities, completeness and facet condition into named predicates.
 Lean checks that the two formulations agree by definition.
 -/

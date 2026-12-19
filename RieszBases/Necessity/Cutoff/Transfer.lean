@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Cutoff.Model
-import RieszBases.Necessity.Cutoff.Sampling
-import RieszBases.Necessity.Cutoff.Multiplier
+module
+
+public import RieszBases.Necessity.Cutoff.Model
+public import RieszBases.Necessity.Cutoff.Sampling
+public import RieszBases.Necessity.Cutoff.Multiplier
+
+@[expose] public section
 
 /-!
 # Transference to spectral half-spaces

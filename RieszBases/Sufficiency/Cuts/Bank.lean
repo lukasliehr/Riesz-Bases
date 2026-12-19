@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Frame
+module
+
+public import RieszBases.Sufficiency.Cuts.Frame
+
+@[expose] public section
 
 /-!
 # Allocating the finitely many signed sites

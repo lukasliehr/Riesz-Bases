@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Algebra
-import RieszBases.Necessity.Cutoff.TraceTests
+module
+
+public import RieszBases.Necessity.Cutoff.Algebra
+public import RieszBases.Necessity.Cutoff.TraceTests
+
+@[expose] public section
 
 /-!
 # Bounded vectors in the regular representation

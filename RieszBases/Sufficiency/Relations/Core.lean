@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.PatchBuilder
+module
+
+public import RieszBases.Sufficiency.Relations.PatchBuilder
+
+@[expose] public section
 
 /-!
 # Core lattice points in the normalized polytope

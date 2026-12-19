@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Budget
+module
+
+public import RieszBases.Sufficiency.Enlargement.Budget
+
+@[expose] public section
 
 /-!
 # Assembly of the Q-box block in Section 6.4

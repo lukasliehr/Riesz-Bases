@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Match
+module
+
+public import RieszBases.Sufficiency.Criterion.Match
+
+@[expose] public section
 
 /-!
 # Resolving and reassembling the physical function

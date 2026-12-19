@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.Kato
+module
+
+public import RieszBases.Toolkit.Kato
+
+@[expose] public section
 
 /-!
 # The exchange lemma without square roots

@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Kernel
-import RieszBases.Sufficiency.Criterion.Independence
+module
+
+public import RieszBases.Sufficiency.Criterion.Kernel
+public import RieszBases.Sufficiency.Criterion.Independence
+
+@[expose] public section
 
 /-!
 # Cardinality of the independent columns

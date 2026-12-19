@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Sampling
+module
+
+public import RieszBases.Sufficiency.Criterion.Sampling
+
+@[expose] public section
 
 /-!
 # The kernel of restriction to the patch

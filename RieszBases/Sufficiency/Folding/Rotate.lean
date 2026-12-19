@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Folding.Short
-import RieszBases.Sufficiency.Folding.Jumps
+module
+
+public import RieszBases.Sufficiency.Folding.Short
+public import RieszBases.Sufficiency.Folding.Jumps
+
+@[expose] public section
 
 /-!
 # Half-open arcs and their rotations

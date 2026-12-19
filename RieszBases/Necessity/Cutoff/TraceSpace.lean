@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Symbols
+module
+
+public import RieszBases.Necessity.Cutoff.Symbols
+
+@[expose] public section
 
 /-!
 # A finite represented algebra and its line averages

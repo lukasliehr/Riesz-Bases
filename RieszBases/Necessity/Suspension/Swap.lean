@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Sections
-import RieszBases.Necessity.Suspension.Mode
+module
+
+public import RieszBases.Necessity.Suspension.Sections
+public import RieszBases.Necessity.Suspension.Mode
+
+@[expose] public section
 
 /-!
 # Moving the sequence index through the product identification
@@ -27,7 +31,7 @@ abbrev productMeasure := (volume : Measure (T^2)).prod ν
 
 abbrev productL2 := Lp ℂ 2 (productMeasure ν)
 
-private def incl (i : ι) : productL2 ν →ₗᵢ[ℂ] Space (seqL2 ν ι) :=
+def incl (i : ι) : productL2 ν →ₗᵢ[ℂ] Space (seqL2 ν ι) :=
   let T := lp.singleContinuousLinearMap ℂ (fun _ : ι => Lp ℂ 2 ν) 2 i
   let U := T.compLpL 2 (volume : Measure (T^2))
   ((U.toLinearMap.isometryOfInner fun x y => by
@@ -57,7 +61,7 @@ private theorem orthogonal_incl :
   rw [h₁,h₂,lp.inner_single_left,lp.single_apply,Pi.single_eq_of_ne hij,inner_zero_right]
   rfl
 
-private def coord (i : ι) (x : Space (seqL2 ν ι)) : Space (Lp ℂ 2 ν) :=
+def coord (i : ι) (x : Space (seqL2 ν ι)) : Space (Lp ℂ 2 ν) :=
   (lp.evalCLM ℂ (fun _ : ι => Lp ℂ 2 ν) 2 i).compLp x
 
 omit [IsFiniteMeasure ν] [TopologicalSpace.SeparableSpace (Lp ℂ 2 ν)] [DecidableEq ι]
@@ -74,7 +78,7 @@ private theorem inner_incl (i : ι) (x : Space (seqL2 ν ι)) (f : productL2 ν)
   filter_upwards [coeFn_coord ν ι i x, coeFn_incl ν ι i f] with s h₁ h₂
   rw [h₁,h₂,lp.inner_single_right]
 
-private theorem hilbertSum_incl : IsHilbertSum ℂ (fun _ : ι => productL2 ν) (incl ν ι) := by
+theorem hilbertSum_incl : IsHilbertSum ℂ (fun _ : ι => productL2 ν) (incl ν ι) := by
   refine IsHilbertSum.mk (orthogonal_incl ν ι) ?_
   rw [← eq_top_iff, ← Submodule.orthogonal_eq_bot_iff, Submodule.orthogonal_closure]
   refine (Submodule.eq_bot_iff _).2 fun x hx => ?_

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Step
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Step
+
+@[expose] public section
 
 /-!
 # Rational graph boxes and a small ordered remainder

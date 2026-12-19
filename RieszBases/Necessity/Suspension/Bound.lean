@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Stationary
-import RieszBases.Necessity.Suspension.Joint
+module
+
+public import RieszBases.Necessity.Suspension.Stationary
+public import RieszBases.Necessity.Suspension.Joint
+
+@[expose] public section
 
 /-!
 # The bound for the full joint spectral projection

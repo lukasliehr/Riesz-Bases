@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Relations.Generic
-import Mathlib.Algebra.BigOperators.Finsupp.Basic
-import Mathlib.Algebra.MvPolynomial.Eval
+module
+
+public import RieszBases.Sufficiency.Relations.Generic
+public import Mathlib.Algebra.BigOperators.Finsupp.Basic
+public import Mathlib.Algebra.MvPolynomial.Eval
+
+@[expose] public section
 
 /-!
 # Laurent monomials and algebraic independence

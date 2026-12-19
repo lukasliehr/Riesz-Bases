@@ -1,7 +1,11 @@
-import RieszBases.Sufficiency.Relations.Axis
-import RieszBases.Sufficiency.Relations.Shrink
-import RieszBases.Sufficiency.Directions
-import RieszBases.Box
+module
+
+public import RieszBases.Sufficiency.Relations.Axis
+public import RieszBases.Sufficiency.Relations.Shrink
+public import RieszBases.Sufficiency.Directions
+public import RieszBases.Box
+
+@[expose] public section
 
 /-!
 # Input to the analytic folding criterion

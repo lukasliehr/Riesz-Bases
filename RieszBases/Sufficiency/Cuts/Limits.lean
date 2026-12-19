@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Request
+module
+
+public import RieszBases.Sufficiency.Cuts.Request
+
+@[expose] public section
 
 /-!
 # Uniform parameter bounds for programming

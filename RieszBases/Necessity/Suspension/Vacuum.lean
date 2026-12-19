@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Action
+module
+
+public import RieszBases.Necessity.Suspension.Action
+
+@[expose] public section
 
 /-!
 # The unit vector for the finite corner

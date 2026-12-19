@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Sheets
+module
+
+public import RieszBases.Sufficiency.Folding.Sheets
+
+@[expose] public section
 
 /-!
 # Frequency arithmetic for a fold

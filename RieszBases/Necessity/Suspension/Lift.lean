@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.ProjectionLift
+module
+
+public import RieszBases.Toolkit.ProjectionLift
+
+@[expose] public section
 
 /-!
 # Comparing projections transported by different embeddings

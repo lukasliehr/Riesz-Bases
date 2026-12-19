@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Product
+module
+
+public import RieszBases.Sufficiency.Folding.Product
+
+@[expose] public section
 
 /-!
 # Lower synthesis estimate on nested fibres

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Mesh
+module
+
+public import RieszBases.Sufficiency.Subdivision.Mesh
+
+@[expose] public section
 
 /-!
 # Rational displacement and the remaining small tiles

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Safety
+module
+
+public import RieszBases.Sufficiency.Subdivision.Safety
+
+@[expose] public section
 
 /-!
 # Adapted boxes over the mesh

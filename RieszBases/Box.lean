@@ -1,4 +1,8 @@
-import RieszBases.Transfer
+module
+
+public import RieszBases.Transfer
+
+@[expose] public section
 
 /-!
 # Boxes admit (orthogonal) Riesz bases of exponentials

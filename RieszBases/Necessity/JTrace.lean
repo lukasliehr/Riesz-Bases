@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Twisted
+module
+
+public import RieszBases.Necessity.Twisted
+
+@[expose] public section
 
 /-!
 # The `J`-trace and eigenfunctions on the hull

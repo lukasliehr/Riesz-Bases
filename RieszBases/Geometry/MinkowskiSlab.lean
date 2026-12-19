@@ -1,4 +1,8 @@
-import RieszBases.Geometry.HRep
+module
+
+public import RieszBases.Geometry.HRep
+
+@[expose] public section
 
 /-!
 # Slab estimates in rotated coordinates

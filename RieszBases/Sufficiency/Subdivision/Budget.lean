@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Run
+module
+
+public import RieszBases.Sufficiency.Subdivision.Run
+
+@[expose] public section
 
 /-!
 # Diameter budget in codimension at least two

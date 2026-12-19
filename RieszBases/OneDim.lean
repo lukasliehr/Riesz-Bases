@@ -1,5 +1,9 @@
-import RieszBases.Box
-import RieszBases.Convex
+module
+
+public import RieszBases.Box
+public import RieszBases.Convex
+
+@[expose] public section
 
 /-!
 # The one-dimensional case

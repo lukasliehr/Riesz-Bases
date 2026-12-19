@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Faces
+module
+
+public import RieszBases.Sufficiency.Subdivision.Faces
+
+@[expose] public section
 
 /-!
 # The lifting estimate for adapted boxes

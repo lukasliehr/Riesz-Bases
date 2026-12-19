@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Suspension.Wrap
-import RieszBases.Necessity.Suspension.Intertwine
-import RieszBases.Necessity.Suspension.Average
+module
+
+public import RieszBases.Necessity.Suspension.Wrap
+public import RieszBases.Necessity.Suspension.Intertwine
+public import RieszBases.Necessity.Suspension.Average
+
+@[expose] public section
 
 /-!
 # Integral formula for stationary occupancy

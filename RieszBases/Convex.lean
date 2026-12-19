@@ -1,4 +1,8 @@
-import RieszBases.Basic
+module
+
+public import RieszBases.Basic
+
+@[expose] public section
 
 /-!
 # Measure-theoretic facts about convex sets in `ℝ^d`

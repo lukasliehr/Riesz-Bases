@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Model
-import RieszBases.Toolkit.Families
+module
+
+public import RieszBases.Sufficiency.Criterion.Model
+public import RieszBases.Toolkit.Families
+
+@[expose] public section
 
 /-!
 # The synthesis coordinate map

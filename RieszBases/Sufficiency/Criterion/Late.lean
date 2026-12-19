@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Projections
+module
+
+public import RieszBases.Sufficiency.Criterion.Projections
+
+@[expose] public section
 
 /-!
 # Vanishing of the strictly later rows

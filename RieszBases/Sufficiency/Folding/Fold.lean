@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Folding.Lower
-import RieszBases.Sufficiency.Folding.Phase
-import RieszBases.Sufficiency.Folding.Vandermonde
+module
+
+public import RieszBases.Sufficiency.Folding.Lower
+public import RieszBases.Sufficiency.Folding.Phase
+public import RieszBases.Sufficiency.Folding.Vandermonde
+
+@[expose] public section
 
 /-!
 # Folding in one coordinate

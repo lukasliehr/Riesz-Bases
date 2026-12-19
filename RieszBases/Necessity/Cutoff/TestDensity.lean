@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.RelativeBound
-import RieszBases.Necessity.Cutoff.TestCore
+module
+
+public import RieszBases.Necessity.Cutoff.RelativeBound
+public import RieszBases.Necessity.Cutoff.TestCore
+
+@[expose] public section
 
 /-!
 # Reduction to product tests

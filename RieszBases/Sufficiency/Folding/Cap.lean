@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Folding.Count
-import RieszBases.Sufficiency.Nazarov
+module
+
+public import RieszBases.Sufficiency.Folding.Count
+public import RieszBases.Sufficiency.Nazarov
+
+@[expose] public section
 
 /-!
 # Strict decrease by the endpoint moment bound

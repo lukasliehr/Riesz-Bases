@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.TraceSpace
-import RieszBases.Necessity.Cutoff.Relative
+module
+
+public import RieszBases.Necessity.Cutoff.TraceSpace
+public import RieszBases.Necessity.Cutoff.Relative
+
+@[expose] public section
 
 /-!
 # The relative tests from the finite algebra

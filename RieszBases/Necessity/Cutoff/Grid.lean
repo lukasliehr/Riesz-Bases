@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.CircleCut
+module
+
+public import RieszBases.Toolkit.CircleCut
+
+@[expose] public section
 
 /-!
 # A finite sampling grid for the circle estimate

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Short
+module
+
+public import RieszBases.Sufficiency.Folding.Short
+
+@[expose] public section
 
 /-!
 # Product cubes as half-open fundamental domains

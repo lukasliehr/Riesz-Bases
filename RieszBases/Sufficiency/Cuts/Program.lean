@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Cuts.Frames
-import RieszBases.Sufficiency.Cuts.Packing
+module
+
+public import RieszBases.Sufficiency.Cuts.Frames
+public import RieszBases.Sufficiency.Cuts.Packing
+
+@[expose] public section
 
 /-!
 # From a total budget to programmed windows

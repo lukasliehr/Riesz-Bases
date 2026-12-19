@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Pack
+module
+
+public import RieszBases.Necessity.Cutoff.Pack
+
+@[expose] public section
 
 /-!
 # Projection onto a line-invariant algebra

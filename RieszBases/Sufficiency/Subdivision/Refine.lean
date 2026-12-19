@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Batch
-import RieszBases.Sufficiency.GraphSplit.Result
+module
+
+public import RieszBases.Sufficiency.Subdivision.Batch
+public import RieszBases.Sufficiency.GraphSplit.Result
+
+@[expose] public section
 
 /-!
 # Appending the thin graph bands

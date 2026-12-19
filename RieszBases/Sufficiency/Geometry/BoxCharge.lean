@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Geometry.Charge
-import RieszBases.Sufficiency.Geometry.Reduce
-import RieszBases.Sufficiency.Cuts.Data
+module
+
+public import RieszBases.Sufficiency.Geometry.Charge
+public import RieszBases.Sufficiency.Geometry.Reduce
+public import RieszBases.Sufficiency.Cuts.Data
+
+@[expose] public section
 
 /-!
 # Rectangular sets have zero charge

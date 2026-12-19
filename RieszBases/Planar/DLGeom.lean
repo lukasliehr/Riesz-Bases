@@ -1,4 +1,8 @@
-import RieszBases.Planar.LocBessel
+module
+
+public import RieszBases.Planar.LocBessel
+
+@[expose] public section
 
 /-!
 # The Debernardi–Lev step: geometry and the pointwise decomposition

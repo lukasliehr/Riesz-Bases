@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.PlanLaw
+module
+
+public import RieszBases.Sufficiency.Geometry.PlanLaw
+
+@[expose] public section
 
 /-!
 # Composable steps in the proof of sufficiency

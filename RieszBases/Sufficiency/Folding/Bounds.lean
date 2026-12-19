@@ -1,4 +1,8 @@
-import RieszBases.Planar.FunHilbert
+module
+
+public import RieszBases.Planar.FunHilbert
+
+@[expose] public section
 
 /-!
 # Estimates for subfamilies with ambient indices

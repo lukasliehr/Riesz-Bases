@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Flow
+module
+
+public import RieszBases.Necessity.Cutoff.Flow
+
+@[expose] public section
 
 /-!
 # Integrating the spectral multipliers

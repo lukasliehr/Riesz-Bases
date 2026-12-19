@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Geometry.Coordinates
-import RieszBases.Sufficiency.Geometry.Neighborhood
-import RieszBases.Sufficiency.Relations.PatchGeometry
+module
+
+public import RieszBases.Sufficiency.Geometry.Coordinates
+public import RieszBases.Sufficiency.Geometry.Neighborhood
+public import RieszBases.Sufficiency.Relations.PatchGeometry
+
+@[expose] public section
 
 /-!
 # Neighborhoods for the coordinate and oblique tests

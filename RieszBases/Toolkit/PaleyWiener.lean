@@ -1,5 +1,9 @@
-import RieszBases.Toolkit.Families
-import RieszBases.RieszFamily
+module
+
+public import RieszBases.Toolkit.Families
+public import RieszBases.RieszFamily
+
+@[expose] public section
 
 /-!
 # Paley–Wiener stability

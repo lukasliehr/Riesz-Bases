@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Steps
+module
+
+public import RieszBases.Sufficiency.Criterion.Steps
+
+@[expose] public section
 
 /-!
 # Choosing the initial columns and adjoining successive blocks

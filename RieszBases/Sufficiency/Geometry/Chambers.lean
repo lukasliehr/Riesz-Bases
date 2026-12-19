@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.LocalCount
-import RieszBases.Sufficiency.Geometry.BoxCharge
+module
+
+public import RieszBases.Sufficiency.Geometry.LocalCount
+public import RieszBases.Sufficiency.Geometry.BoxCharge
+
+@[expose] public section
 
 /-!
 # Crossing the walls of a finite translation family (Lemma 6.1)

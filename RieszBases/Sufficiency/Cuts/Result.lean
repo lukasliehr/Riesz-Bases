@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Allocation
+module
+
+public import RieszBases.Sufficiency.Cuts.Allocation
+
+@[expose] public section
 
 /-!
 # Realization of prescribed coordinate tests

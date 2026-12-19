@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Locus
+module
+
+public import RieszBases.Sufficiency.Relations.Locus
+
+@[expose] public section
 
 /-!
 # From a finite exponent configuration to a frequency patch

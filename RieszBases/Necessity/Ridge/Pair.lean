@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Polar
+module
+
+public import RieszBases.Necessity.Ridge.Polar
+
+@[expose] public section
 
 /-!
 # Simultaneous polar exchanges

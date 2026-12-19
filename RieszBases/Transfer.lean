@@ -1,4 +1,8 @@
-import RieszBases.RieszFamily
+module
+
+public import RieszBases.RieszFamily
+
+@[expose] public section
 
 /-!
 # Invariance properties of "admits a Riesz basis of exponentials"

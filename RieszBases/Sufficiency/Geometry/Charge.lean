@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Geometry.Centering
-import RieszBases.Sufficiency.Relations.PatchBuilder
-import RieszBases.Sufficiency.Criterion.Patterns
+module
+
+public import RieszBases.Sufficiency.Geometry.Centering
+public import RieszBases.Sufficiency.Relations.PatchBuilder
+public import RieszBases.Sufficiency.Criterion.Patterns
+
+@[expose] public section
 
 /-!
 # Periodic counts modulo rectangular step functions

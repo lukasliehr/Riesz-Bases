@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Fixed
-import RieszBases.Necessity.Cutoff.BoundCore
+module
+
+public import RieszBases.Necessity.Cutoff.Fixed
+public import RieszBases.Necessity.Cutoff.BoundCore
+
+@[expose] public section
 
 /-!
 # The relative ball estimate for transverse row columns

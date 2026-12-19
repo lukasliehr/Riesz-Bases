@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Carry
+module
+
+public import RieszBases.Sufficiency.Cuts.Carry
+
+@[expose] public section
 
 /-!
 # Families with private tests

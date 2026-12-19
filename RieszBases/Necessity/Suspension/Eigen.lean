@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Cuts
+module
+
+public import RieszBases.Necessity.Suspension.Cuts
+
+@[expose] public section
 
 /-!
 # Eigenspaces in the suspension variables

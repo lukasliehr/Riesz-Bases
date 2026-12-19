@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Estimates
+module
+
+public import RieszBases.Sufficiency.Relations.Estimates
+
+@[expose] public section
 
 /-!
 # Frequency patch for normalized polytopes with protected sites

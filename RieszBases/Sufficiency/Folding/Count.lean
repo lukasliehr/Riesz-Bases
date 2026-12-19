@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Folding.Jumps
-import RieszBases.Sufficiency.Folding.Phase
+module
+
+public import RieszBases.Sufficiency.Folding.Jumps
+public import RieszBases.Sufficiency.Folding.Phase
+
+@[expose] public section
 
 /-!
 # Jumps of a folded multiplicity

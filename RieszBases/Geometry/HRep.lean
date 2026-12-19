@@ -1,4 +1,8 @@
-import RieszBases.Geometry.BMEquality
+module
+
+public import RieszBases.Geometry.BMEquality
+
+@[expose] public section
 
 /-!
 # Finite half-space representations of polytopes

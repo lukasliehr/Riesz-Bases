@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.ProductBound
-import RieszBases.Necessity.Suspension.Factor
+module
+
+public import RieszBases.Necessity.Suspension.ProductBound
+public import RieszBases.Necessity.Suspension.Factor
+
+@[expose] public section
 
 /-!
 # Finite operator words

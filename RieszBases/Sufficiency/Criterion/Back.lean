@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Sections
-import RieszBases.Sufficiency.Criterion.Dual
+module
+
+public import RieszBases.Sufficiency.Criterion.Sections
+public import RieszBases.Sufficiency.Criterion.Dual
+
+@[expose] public section
 
 /-!
 # The physical coordinate map

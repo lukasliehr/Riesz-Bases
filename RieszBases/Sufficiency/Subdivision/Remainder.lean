@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Induct
-import RieszBases.Sufficiency.Geometry.Counting
+module
+
+public import RieszBases.Sufficiency.Subdivision.Induct
+public import RieszBases.Sufficiency.Geometry.Counting
+
+@[expose] public section
 
 /-!
 # The unassigned remainder is a rectangular step set

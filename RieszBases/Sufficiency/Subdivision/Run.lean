@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Subdivision.Graph
-import RieszBases.Sufficiency.Subdivision.Nesting
-import RieszBases.Sufficiency.Subdivision.Stock
+module
+
+public import RieszBases.Sufficiency.Subdivision.Graph
+public import RieszBases.Sufficiency.Subdivision.Nesting
+public import RieszBases.Sufficiency.Subdivision.Stock
+
+@[expose] public section
 
 /-!
 # An ordered run of boxes over one cell

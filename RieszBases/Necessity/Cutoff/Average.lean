@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Transfer
+module
+
+public import RieszBases.Necessity.Cutoff.Transfer
+
+@[expose] public section
 
 /-!
 # Finite means for stationary tests

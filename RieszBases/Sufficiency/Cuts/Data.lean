@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.Centers
-import RieszBases.Sufficiency.Criterion.Steps
+module
+
+public import RieszBases.Sufficiency.Geometry.Centers
+public import RieszBases.Sufficiency.Criterion.Steps
+
+@[expose] public section
 
 /-!
 # Coordinate cuts with prescribed remainders

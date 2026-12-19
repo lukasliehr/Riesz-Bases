@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Model
+module
+
+public import RieszBases.Necessity.Suspension.Model
+
+@[expose] public section
 
 /-!
 # Joint spectral coordinates and projections

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Columns
-import RieszBases.Necessity.Suspension.ProductBound
+module
+
+public import RieszBases.Necessity.Suspension.Columns
+public import RieszBases.Necessity.Suspension.ProductBound
+
+@[expose] public section
 
 /-!
 # Set operations in the joint calculus

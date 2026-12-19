@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.ExchangeDefects
+module
+
+public import RieszBases.Toolkit.ExchangeDefects
+
+@[expose] public section
 
 /-!
 # From source and target projections to the two side identities

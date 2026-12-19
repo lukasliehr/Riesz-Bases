@@ -1,4 +1,8 @@
-import RieszBases.Necessity.JTrace
+module
+
+public import RieszBases.Necessity.JTrace
+
+@[expose] public section
 
 /-!
 # The test-vector inequality for the twisted representation

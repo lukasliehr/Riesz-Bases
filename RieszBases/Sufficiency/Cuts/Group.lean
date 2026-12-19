@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Limits
+module
+
+public import RieszBases.Sufficiency.Cuts.Limits
+
+@[expose] public section
 
 /-!
 # Programming all the tiles of one orientation

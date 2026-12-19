@@ -1,5 +1,9 @@
-import RieszBases.Geometry.ConvexBody
-import RieszBases.Necessity.Cones
+module
+
+public import RieszBases.Geometry.ConvexBody
+public import RieszBases.Necessity.Cones
+
+@[expose] public section
 
 /-!
 # The boundary of a convex body in the direction `x₀`

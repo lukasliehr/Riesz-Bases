@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Guard
+module
+
+public import RieszBases.Sufficiency.Enlargement.Guard
+
+@[expose] public section
 
 /-!
 # Strict nesting of the enlarged pieces

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Patch
-import RieszBases.Necessity.Suspension.Eigen
+module
+
+public import RieszBases.Necessity.Suspension.Patch
+public import RieszBases.Necessity.Suspension.Eigen
+
+@[expose] public section
 
 /-!
 # Factoring the spectral projections through the invariant projections

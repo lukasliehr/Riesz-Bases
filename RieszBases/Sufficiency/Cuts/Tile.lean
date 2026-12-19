@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Slides
+module
+
+public import RieszBases.Sufficiency.Cuts.Slides
+
+@[expose] public section
 
 /-!
 # Footprints, reflected tiles, and changes of occupation

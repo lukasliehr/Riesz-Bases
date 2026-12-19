@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Cuts.Trace
-import RieszBases.Sufficiency.Criterion.Kernel
+module
+
+public import RieszBases.Sufficiency.Cuts.Trace
+public import RieszBases.Sufficiency.Criterion.Kernel
+
+@[expose] public section
 
 /-!
 # Detecting columns by private exterior exponents

@@ -1,6 +1,10 @@
-import RieszBases.OneDim
-import RieszBases.Necessity.Stationary
-import RieszBases.Necessity.Symmetric
+module
+
+public import RieszBases.OneDim
+public import RieszBases.Necessity.Stationary
+public import RieszBases.Necessity.Symmetric
+
+@[expose] public section
 
 /-!
 # Necessary conditions and low-dimensional facets

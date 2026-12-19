@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Late
+module
+
+public import RieszBases.Sufficiency.Criterion.Late
+
+@[expose] public section
 
 /-!
 # The analytic folding criterion

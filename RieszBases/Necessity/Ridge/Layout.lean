@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Middle
+module
+
+public import RieszBases.Necessity.Ridge.Middle
+
+@[expose] public section
 
 /-!
 # The two extreme height sections

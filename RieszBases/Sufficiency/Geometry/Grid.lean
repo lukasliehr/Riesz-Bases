@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Brick
+module
+
+public import RieszBases.Sufficiency.Geometry.Brick
+
+@[expose] public section
 
 /-!
 # Common rectangular refinement

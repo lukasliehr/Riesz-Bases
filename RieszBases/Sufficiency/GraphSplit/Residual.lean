@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.GraphSplit.Row
-import RieszBases.Sufficiency.GraphSplit.Nest
-import RieszBases.Sufficiency.GraphSplit.Partition
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Row
+public import RieszBases.Sufficiency.GraphSplit.Nest
+public import RieszBases.Sufficiency.GraphSplit.Partition
+
+@[expose] public section
 
 /-!
 # Replacing a small-area graph box by a row of nested thin bands

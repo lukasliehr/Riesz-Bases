@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.ExchangeDefects
+module
+
+public import RieszBases.Toolkit.ExchangeDefects
+
+@[expose] public section
 
 /-!
 # The norm-closed ideal used for the exchange

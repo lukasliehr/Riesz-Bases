@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Bounds
+module
+
+public import RieszBases.Sufficiency.Folding.Bounds
+
+@[expose] public section
 
 /-!
 # Nested product systems

@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.Chambers
-import RieszBases.Sufficiency.Geometry.Grid
+module
+
+public import RieszBases.Sufficiency.Geometry.Chambers
+public import RieszBases.Sufficiency.Geometry.Grid
+
+@[expose] public section
 
 /-!
 # Local families of translated boxes (Lemma 6.1, Step 2)

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Short
-import RieszBases.Necessity.Cutoff.Smooth
+module
+
+public import RieszBases.Necessity.Cutoff.Short
+public import RieszBases.Necessity.Cutoff.Smooth
+
+@[expose] public section
 
 /-!
 # Preservation of relative nullity by bounded intervals

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Positive
-import RieszBases.Necessity.Cutoff.CornerWords
+module
+
+public import RieszBases.Necessity.Cutoff.Positive
+public import RieszBases.Necessity.Cutoff.CornerWords
+
+@[expose] public section
 
 /-!
 # Fixed vectors and the two expectation identities

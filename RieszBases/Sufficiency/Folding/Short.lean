@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Folding.Fold
-import RieszBases.Box
+module
+
+public import RieszBases.Sufficiency.Folding.Fold
+public import RieszBases.Box
+
+@[expose] public section
 
 /-!
 # Short intervals and integer frequencies

@@ -1,4 +1,8 @@
-import RieszBases.Planar.DLGeom
+module
+
+public import RieszBases.Planar.DLGeom
+
+@[expose] public section
 
 /-!
 # The Debernardi–Lev step: analysis

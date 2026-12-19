@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Lower
+module
+
+public import RieszBases.Sufficiency.Folding.Lower
+
+@[expose] public section
 
 /-!
 # A finite number of modulated systems

@@ -1,4 +1,9 @@
-import Showcase_WithProofs
+module
+
+public import Solution
+public import RieszBases
+
+@[expose] public section
 
 /-!
 # Examples and checks of the public definitions

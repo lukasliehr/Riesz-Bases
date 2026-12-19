@@ -1,5 +1,9 @@
-import RieszBases.Geometry.HRep
-import RieszBases.Box
+module
+
+public import RieszBases.Geometry.HRep
+public import RieszBases.Box
+
+@[expose] public section
 
 /-!
 # Normalizing the facet inequalities for sufficiency

@@ -1,7 +1,12 @@
-import Mathlib.Analysis.Calculus.Implicit
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic.LinearCombination
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+module
+
+public import Mathlib.Analysis.Calculus.Implicit
+public import Mathlib.Analysis.Calculus.FDeriv.Const
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+
+@[expose] public section
 
 /-!
 # Differentiating a relation on a regular level set

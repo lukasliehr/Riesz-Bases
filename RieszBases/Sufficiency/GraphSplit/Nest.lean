@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Band
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Band
+
+@[expose] public section
 
 /-!
 # Consecutive bands nest by moving inward

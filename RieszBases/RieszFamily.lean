@@ -1,4 +1,8 @@
-import RieszBases.Basic
+module
+
+public import RieszBases.Basic
+
+@[expose] public section
 
 /-!
 # Riesz bases of `L²(μ)` given by families of functions

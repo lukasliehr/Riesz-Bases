@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Back
+module
+
+public import RieszBases.Sufficiency.Criterion.Back
+
+@[expose] public section
 
 /-!
 # The equations in the unshifted coordinates

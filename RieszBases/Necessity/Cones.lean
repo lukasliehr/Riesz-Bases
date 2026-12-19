@@ -1,6 +1,10 @@
-import RieszBases.Necessity.StationaryData
-import RieszBases.Geometry.RadialCone
-import RieszBases.Toolkit.Kato
+module
+
+public import RieszBases.Necessity.StationaryData
+public import RieszBases.Geometry.RadialCone
+public import RieszBases.Toolkit.Kato
+
+@[expose] public section
 
 /-!
 # The convex body is a polytope: radial cones are closed (Section 8 of the paper)

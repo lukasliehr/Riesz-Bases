@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Cuts.Jobs
-import RieszBases.Sufficiency.Cuts.Admissible
+module
+
+public import RieszBases.Sufficiency.Cuts.Jobs
+public import RieszBases.Sufficiency.Cuts.Admissible
+
+@[expose] public section
 
 /-!
 # Allocated requests implement the prescribed tests

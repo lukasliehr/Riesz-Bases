@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Enlargement.Enlarge
-import RieszBases.Sufficiency.Enlargement.AssemblyData
+module
+
+public import RieszBases.Sufficiency.Enlargement.Enlarge
+public import RieszBases.Sufficiency.Enlargement.AssemblyData
+
+@[expose] public section
 
 /-!
 # Size, charge and placement of enlarged pieces

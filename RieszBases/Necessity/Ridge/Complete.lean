@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Ridge.Concrete
-import RieszBases.Necessity.Cutoff.Transverse
+module
+
+public import RieszBases.Necessity.Ridge.Concrete
+public import RieszBases.Necessity.Cutoff.Transverse
+
+@[expose] public section
 
 /-!
 # The two-direction ridge construction

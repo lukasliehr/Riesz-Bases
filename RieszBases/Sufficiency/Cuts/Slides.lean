@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Bank
+module
+
+public import RieszBases.Sufficiency.Cuts.Bank
+
+@[expose] public section
 
 /-!
 # Effect of one translation at a writable site

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Phase
-import RieszBases.Necessity.Suspension.Lift
+module
+
+public import RieszBases.Necessity.Suspension.Phase
+public import RieszBases.Necessity.Suspension.Lift
+
+@[expose] public section
 
 /-!
 # Suspension modes and the stationary comparison
@@ -46,22 +50,22 @@ theorem coeFn_constant (x : H) :
 variable [CompleteSpace H] [TopologicalSpace.SeparableSpace H]
   (R : UnitaryRepZd (n + 2) H)
 
-private def modeFn (k : Index) (x : H) (s : T^2) : H :=
+def modeFn (k : Index) (x : H) (s : T^2) : H :=
   mFourier k s • phase R (tLift 2 s) x
 
-private theorem norm_modeFn (k : Index) (x : H) (s : T^2) : ‖modeFn R k x s‖ = ‖x‖ := by
+theorem norm_modeFn (k : Index) (x : H) (s : T^2) : ‖modeFn R k x s‖ = ‖x‖ := by
   rw [modeFn, norm_smul, norm_mFourier_apply, one_mul, norm_phase]
 
-private theorem modeFn_memLp (k : Index) (x : H) : MemLp (modeFn R k x) 2 volume := by
+theorem modeFn_memLp (k : Index) (x : H) : MemLp (modeFn R k x) 2 volume := by
   refine MemLp.of_bound ?_ ‖x‖ (ae_of_all _ fun s => (norm_modeFn R k x s).le)
   exact (mFourier k).continuous.aestronglyMeasurable.smul
     ((continuous_phase R x).stronglyMeasurable.comp_measurable
       measurableEmbedding_tLift.measurable).aestronglyMeasurable
 
-private def modeVal (k : Index) (x : H) : Space H :=
+def modeVal (k : Index) (x : H) : Space H :=
   (modeFn_memLp R k x).toLp _
 
-private theorem coeFn_modeVal (k : Index) (x : H) :
+theorem coeFn_modeVal (k : Index) (x : H) :
     (modeVal R k x : (T^2) → H) =ᵐ[volume] modeFn R k x :=
   (modeFn_memLp R k x).coeFn_toLp
 

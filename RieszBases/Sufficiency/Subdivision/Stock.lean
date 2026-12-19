@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Batch
-import RieszBases.Sufficiency.Subdivision.Projection
+module
+
+public import RieszBases.Sufficiency.Subdivision.Batch
+public import RieszBases.Sufficiency.Subdivision.Projection
+
+@[expose] public section
 
 /-!
 # Retaining the placing data during the induction over faces

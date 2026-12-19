@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Defs
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Defs
+
+@[expose] public section
 
 /-!
 # Graph coordinates for an arbitrary signed vertical normal

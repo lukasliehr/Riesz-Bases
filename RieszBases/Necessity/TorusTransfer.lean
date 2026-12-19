@@ -1,5 +1,9 @@
-import RieszBases.Necessity.FormBound
-import RieszBases.Box
+module
+
+public import RieszBases.Necessity.FormBound
+public import RieszBases.Box
+
+@[expose] public section
 
 /-!
 # From `ℝ^d` to the torus

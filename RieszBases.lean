@@ -1,4 +1,8 @@
-import RieszBases.MainTheorem
+module
+
+public import RieszBases.MainTheorem
+
+@[expose] public section
 
 /-!
 # Convex sets admitting a Riesz basis of exponentials

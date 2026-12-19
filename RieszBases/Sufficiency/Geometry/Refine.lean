@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Packet
+module
+
+public import RieszBases.Sufficiency.Geometry.Packet
+
+@[expose] public section
 
 /-!
 # Removing previous families of boxes

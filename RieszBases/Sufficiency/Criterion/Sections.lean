@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Model
+module
+
+public import RieszBases.Sufficiency.Criterion.Model
+
+@[expose] public section
 
 /-!
 # Reading the model on the physical lattice sheets

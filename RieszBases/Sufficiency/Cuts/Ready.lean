@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Script
+module
+
+public import RieszBases.Sufficiency.Cuts.Script
+
+@[expose] public section
 
 /-!
 # Compiling the programmed tests

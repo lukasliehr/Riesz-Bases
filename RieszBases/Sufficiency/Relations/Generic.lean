@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Relations.Axis
-import RieszBases.Sufficiency.Relations.Forms
+module
+
+public import RieszBases.Sufficiency.Relations.Axis
+public import RieszBases.Sufficiency.Relations.Forms
+
+@[expose] public section
 
 /-!
 # Generic initial forms for Proposition 3.1

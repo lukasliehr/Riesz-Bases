@@ -25,7 +25,7 @@ $$
 $$
 
 for every finite $S \subseteq \Lambda$ and every choice of complex coefficients $c_\xi$.
-The Lean definitions `IsCompleteSystem` and `HasRieszBounds` in [Showcase.lean](Showcase.lean) express these
+The Lean definitions `IsCompleteSystem` and `HasRieszBounds` in [Challenge.lean](Challenge.lean) express these
 two conditions.
 
 The geometric conditions concern $\overline K$. A facet is a face of
@@ -33,8 +33,8 @@ dimension $d-1$. There is no symmetry requirement on faces of lower dimension.
 
 ## Guide
 
-Start with [Showcase.lean](Showcase.lean). It gives all the definitions needed
-to read `MainResult` and imports only Mathlib. [Showcase_WithProofs.lean](Showcase_WithProofs.lean)
+Start with [Challenge.lean](Challenge.lean). It gives all the definitions needed
+to read `MainResult` and imports only Mathlib. [Solution.lean](Solution.lean)
 gives the identical statement with the complete proof.
 
 - [MainTheorem.lean](RieszBases/MainTheorem.lean) combines [necessity](RieszBases/Necessity/StatementB.lean),
@@ -54,5 +54,5 @@ lake build
 To run the axiom audit separately after the build, use
 `lake env lean RieszBases/Checks/Axioms.lean`.
 On Linux with Bubblewrap installed, `lake comparator` uses
-[comparator.json](comparator.json) to compare the two showcases and
+[comparator.json](comparator.json) to compare the two files and
 check the proof of `MainResult`.

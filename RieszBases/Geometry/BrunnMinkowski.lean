@@ -1,5 +1,9 @@
-import RieszBases.Geometry.ConvexBody
-import RieszBases.Geometry.Quantile
+module
+
+public import RieszBases.Geometry.ConvexBody
+public import RieszBases.Geometry.Quantile
+
+@[expose] public section
 
 /-!
 # The Brunn–Minkowski inequality

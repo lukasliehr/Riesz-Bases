@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Criterion.Sampling
-import RieszBases.Sufficiency.Criterion.Independence
-import RieszBases.Sufficiency.Folding.Vandermonde
+module
+
+public import RieszBases.Sufficiency.Criterion.Sampling
+public import RieszBases.Sufficiency.Criterion.Independence
+public import RieszBases.Sufficiency.Folding.Vandermonde
+
+@[expose] public section
 
 /-!
 # Every independent list is sampled by its prefix

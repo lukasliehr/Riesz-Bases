@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.Partition
-import RieszBases.Sufficiency.Subdivision.Defs
+module
+
+public import RieszBases.Sufficiency.Geometry.Partition
+public import RieszBases.Sufficiency.Subdivision.Defs
+
+@[expose] public section
 
 /-!
 # Lemma 6.1

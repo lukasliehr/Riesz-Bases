@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Criterion.Rank
+module
+
+public import RieszBases.Sufficiency.Criterion.Rank
+
+@[expose] public section
 
 /-!
 # Resolving the physical coordinates on each pattern

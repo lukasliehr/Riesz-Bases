@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Scale
+module
+
+public import RieszBases.Sufficiency.Folding.Scale
+
+@[expose] public section
 
 /-!
 # Integer-lattice Riesz bases for rectangular step sets

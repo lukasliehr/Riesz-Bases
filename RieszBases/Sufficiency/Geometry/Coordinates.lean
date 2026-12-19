@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.Centering
-import RieszBases.Sufficiency.Relations.Locus
+module
+
+public import RieszBases.Sufficiency.Geometry.Centering
+public import RieszBases.Sufficiency.Relations.Locus
+
+@[expose] public section
 
 /-!
 # Choosing coordinate facet normals

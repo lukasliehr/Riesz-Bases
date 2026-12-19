@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Suspension.Swap
-import RieszBases.Necessity.Suspension.Action
-import RieszBases.Necessity.Suspension.Shift
+module
+
+public import RieszBases.Necessity.Suspension.Swap
+public import RieszBases.Necessity.Suspension.Action
+public import RieszBases.Necessity.Suspension.Shift
+
+@[expose] public section
 
 /-!
 # The scalar-coefficient model of the suspension

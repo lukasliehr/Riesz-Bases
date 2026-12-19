@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.GraphSplit.Slice
-import RieszBases.Sufficiency.GraphSplit.Residual
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Slice
+public import RieszBases.Sufficiency.GraphSplit.Residual
+
+@[expose] public section
 
 /-!
 # An interval exchange rationalizing one base coordinate

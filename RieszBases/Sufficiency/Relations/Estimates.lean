@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Guards
+module
+
+public import RieszBases.Sufficiency.Relations.Guards
+
+@[expose] public section
 
 /-!
 # Support function bounds for the chosen lattice points

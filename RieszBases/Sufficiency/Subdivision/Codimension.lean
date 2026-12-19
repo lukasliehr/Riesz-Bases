@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Faces
+module
+
+public import RieszBases.Sufficiency.Subdivision.Faces
+
+@[expose] public section
 
 /-!
 # Codimension one

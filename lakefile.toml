@@ -1,6 +1,6 @@
 name = "RieszBases"
 version = "0.1.0"
-defaultTargets = ["RieszBases", "Showcase", "Showcase_WithProofs"]
+defaultTargets = ["RieszBases", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false
@@ -15,7 +15,7 @@ name = "RieszBases"
 globs = ["RieszBases", "RieszBases.Checks.+"]
 
 [[lean_lib]]
-name = "Showcase"
+name = "Challenge"
 
 [[lean_lib]]
-name = "Showcase_WithProofs"
+name = "Solution"

@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.GraphSplit.Height
-import RieszBases.Sufficiency.Geometry.Counting
-import RieszBases.Sufficiency.Cuts.Boxes
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Height
+public import RieszBases.Sufficiency.Geometry.Counting
+public import RieszBases.Sufficiency.Cuts.Boxes
+
+@[expose] public section
 
 /-!
 # Comparing graph pieces with identical translated top planes

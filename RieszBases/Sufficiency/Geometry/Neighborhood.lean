@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Core
+module
+
+public import RieszBases.Sufficiency.Relations.Core
+
+@[expose] public section
 
 /-!
 # Comparing coordinate neighborhoods with norm neighborhoods

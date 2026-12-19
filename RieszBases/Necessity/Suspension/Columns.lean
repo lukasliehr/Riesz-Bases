@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Suspension.Patches
-import RieszBases.Necessity.Suspension.Tail
-import RieszBases.Toolkit.ExchangeDefects
+module
+
+public import RieszBases.Necessity.Suspension.Patches
+public import RieszBases.Necessity.Suspension.Tail
+public import RieszBases.Toolkit.ExchangeDefects
+
+@[expose] public section
 
 /-!
 # Endpoint columns for a single base phase

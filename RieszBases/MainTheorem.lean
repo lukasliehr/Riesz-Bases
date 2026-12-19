@@ -1,6 +1,10 @@
-import RieszBases.OneDim
-import RieszBases.Sufficiency.StatementA
-import RieszBases.Reductions
+module
+
+public import RieszBases.OneDim
+public import RieszBases.Sufficiency.StatementA
+public import RieszBases.Reductions
+
+@[expose] public section
 
 /-!
 # Theorem 1.1 from statements (A), (B) and the planar case

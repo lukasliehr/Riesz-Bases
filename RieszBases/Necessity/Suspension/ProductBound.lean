@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Suspension.Cuts
-import RieszBases.Necessity.Suspension.Bound
-import RieszBases.Necessity.Suspension.Integral
+module
+
+public import RieszBases.Necessity.Suspension.Cuts
+public import RieszBases.Necessity.Suspension.Bound
+public import RieszBases.Necessity.Suspension.Integral
+
+@[expose] public section
 
 /-!
 # Stationary comparison in scalar-coefficient coordinates

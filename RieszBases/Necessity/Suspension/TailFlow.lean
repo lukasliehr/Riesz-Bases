@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Commute
+module
+
+public import RieszBases.Necessity.Suspension.Commute
+
+@[expose] public section
 
 /-!
 # Real tail phases from the integer tail action

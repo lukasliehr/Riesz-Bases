@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.StationaryForm
+module
+
+public import RieszBases.Necessity.Cutoff.StationaryForm
+
+@[expose] public section
 
 /-!
 # Compression of the invariant limit form

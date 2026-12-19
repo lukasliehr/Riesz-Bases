@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Ridge.Layout
+module
+
+public import RieszBases.Necessity.Ridge.Layout
+
+@[expose] public section
 
 /-!
 # Reflection of the four endpoint sections

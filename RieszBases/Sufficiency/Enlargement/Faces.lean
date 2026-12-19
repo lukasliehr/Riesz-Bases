@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Regions
+module
+
+public import RieszBases.Sufficiency.Enlargement.Regions
+
+@[expose] public section
 
 /-!
 # Signed sides and enlarged boxes

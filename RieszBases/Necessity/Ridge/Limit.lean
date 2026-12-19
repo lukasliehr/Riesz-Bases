@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Ridge.Poly
-import RieszBases.Necessity.Ridge.Approach
+module
+
+public import RieszBases.Necessity.Ridge.Poly
+public import RieszBases.Necessity.Ridge.Approach
+
+@[expose] public section
 
 /-!
 # Exact limits of the translated spectral cuts

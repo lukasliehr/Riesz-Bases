@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.Run
-import RieszBases.Sufficiency.Subdivision.Defs
+module
+
+public import RieszBases.Sufficiency.Geometry.Run
+public import RieszBases.Sufficiency.Subdivision.Defs
+
+@[expose] public section
 
 /-!
 # Summing the changes and extracting a legal cut plan

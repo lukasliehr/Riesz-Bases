@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Bounds
+module
+
+public import RieszBases.Sufficiency.Folding.Bounds
+
+@[expose] public section
 
 /-!
 # The finite Fourier matrices on the sheets of a fold

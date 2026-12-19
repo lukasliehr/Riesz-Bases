@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Stationary
+module
+
+public import RieszBases.Necessity.Suspension.Stationary
+
+@[expose] public section
 
 /-!
 # Choosing the four one-sided phase sequences

@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Tile
-import RieszBases.Sufficiency.Geometry.RunPlan
+module
+
+public import RieszBases.Sufficiency.Subdivision.Tile
+public import RieszBases.Sufficiency.Geometry.RunPlan
+
+@[expose] public section
 
 /-!
 # Interface for the first block of the construction

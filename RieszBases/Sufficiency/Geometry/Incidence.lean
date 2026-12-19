@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Orbits
+module
+
+public import RieszBases.Sufficiency.Geometry.Orbits
+
+@[expose] public section
 
 /-!
 # Incidence and local cancellation on a wall

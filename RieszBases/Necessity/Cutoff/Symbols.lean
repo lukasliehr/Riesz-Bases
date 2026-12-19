@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Cesaro
+module
+
+public import RieszBases.Necessity.Cutoff.Cesaro
+
+@[expose] public section
 
 /-!
 # A Hilbert space of averaged symbols

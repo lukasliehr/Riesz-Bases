@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Partition
+module
+
+public import RieszBases.Sufficiency.Subdivision.Partition
+
+@[expose] public section
 
 /-!
 # Congruent meshes of prescribed order

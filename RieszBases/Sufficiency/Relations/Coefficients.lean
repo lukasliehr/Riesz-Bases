@@ -1,8 +1,12 @@
-import RieszBases.Sufficiency.Relations.AlgebraicPatch
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Data.Finsupp.Encodable
-import Mathlib.Analysis.Real.Cardinality
-import Mathlib.RingTheory.Algebraic.Cardinality
+module
+
+public import RieszBases.Sufficiency.Relations.AlgebraicPatch
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Data.Finsupp.Encodable
+public import Mathlib.Analysis.Real.Cardinality
+public import Mathlib.RingTheory.Algebraic.Cardinality
+
+@[expose] public section
 
 /-!
 # Choosing coefficient pairs related by conjugation

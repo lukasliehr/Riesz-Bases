@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Program
+module
+
+public import RieszBases.Sufficiency.Cuts.Program
+
+@[expose] public section
 
 /-!
 # Splitting the prescribed cuts into requests

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Translation
-import RieszBases.Necessity.Suspension.Patches
+module
+
+public import RieszBases.Necessity.Cutoff.Translation
+public import RieszBases.Necessity.Suspension.Patches
+
+@[expose] public section
 
 /-!
 # Projection onto a line-invariant algebra

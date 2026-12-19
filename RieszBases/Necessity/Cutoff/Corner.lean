@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Expectation
+module
+
+public import RieszBases.Necessity.Cutoff.Expectation
+
+@[expose] public section
 
 /-!
 # The finite invariant corner

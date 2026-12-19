@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Folding.Short
-import RieszBases.Sufficiency.Folding.Count
+module
+
+public import RieszBases.Sufficiency.Folding.Short
+public import RieszBases.Sufficiency.Folding.Count
+
+@[expose] public section
 
 /-!
 # Folding on the line and arbitrary single intervals

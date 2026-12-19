@@ -1,4 +1,10 @@
-import Showcase_WithProofs
+module
+
+public import Solution
+public import RieszBases
+meta import Lean.Elab.Command
+meta import Lean.Util.CollectAxioms
+meta import Lean.Util.FoldConsts
 
 /-!
 # Axiom audit
@@ -10,11 +16,11 @@ its main ingredients. An unexpected axiom gives a dependency path.
 
 open Lean
 
-private def allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+meta def allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
 
 /-- Trace just those dependencies that have an extra axiom. Traverse both
 the type and proof. This also reports any unexpected axiom by name. -/
-private partial def checkDeps (path : List Name) (decl : Name) : CoreM Unit := do
+meta partial def checkDeps (path : List Name) (decl : Name) : CoreM Unit := do
   if path.contains decl then return
   let bad := (← collectAxioms decl).filter fun n =>
     !(allowed.contains n)

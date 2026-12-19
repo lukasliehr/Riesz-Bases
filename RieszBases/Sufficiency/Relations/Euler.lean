@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Relations.Jets
-import RieszBases.Sufficiency.Relations.Shrink
-import Mathlib.Algebra.MonoidAlgebra.Basic
+module
+
+public import RieszBases.Sufficiency.Relations.Jets
+public import RieszBases.Sufficiency.Relations.Shrink
+public import Mathlib.Algebra.MonoidAlgebra.Basic
+
+@[expose] public section
 
 /-!
 # The Laurent tangent derivation

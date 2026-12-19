@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Null
-import RieszBases.Necessity.Cutoff.Small
+module
+
+public import RieszBases.Necessity.Cutoff.Null
+public import RieszBases.Necessity.Cutoff.Small
+
+@[expose] public section
 
 /-!
 # Relative nullity and transverse products

@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Regular
-import RieszBases.Necessity.Suspension.Eigen
+module
+
+public import RieszBases.Necessity.Cutoff.Regular
+public import RieszBases.Necessity.Suspension.Eigen
+
+@[expose] public section
 
 /-!
 # The first-coordinate translations normalize the finite algebra

@@ -1,6 +1,10 @@
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.RingTheory.Ideal.Prime
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.RingTheory.Ideal.Prime
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # An algebraic substitute for germs on the zero locus

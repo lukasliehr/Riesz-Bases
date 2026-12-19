@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Gluing
+module
+
+public import RieszBases.Sufficiency.Relations.Gluing
+
+@[expose] public section
 
 /-!
 # Support-controlled Laurent division (Lemma 3.2)

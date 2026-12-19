@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Tile
+module
+
+public import RieszBases.Sufficiency.Cuts.Tile
+
+@[expose] public section
 
 /-!
 # Programming a height profile over a single tile

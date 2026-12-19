@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Remainder
+module
+
+public import RieszBases.Sufficiency.Enlargement.Remainder
+
+@[expose] public section
 
 /-!
 # Windows of uniformly controlled size

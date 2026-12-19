@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Cutoff.Positive
-import RieszBases.Necessity.Cutoff.Clip
+module
+
+public import RieszBases.Necessity.Cutoff.Positive
+public import RieszBases.Necessity.Cutoff.Clip
+
+@[expose] public section
 
 /-!
 # Relative bounds from a tracial cutoff

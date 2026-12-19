@@ -1,5 +1,9 @@
-import RieszBases.Necessity.StatementB
-import RieszBases.Planar.Polygon
+module
+
+public import RieszBases.Necessity.StatementB
+public import RieszBases.Planar.Polygon
+
+@[expose] public section
 
 /-!
 # Necessity in every dimension and the characterization for d ≤ 2

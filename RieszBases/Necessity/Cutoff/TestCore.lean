@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.TraceTests
+module
+
+public import RieszBases.Necessity.Cutoff.TraceTests
+
+@[expose] public section
 
 /-!
 # Projection onto the space of vanishing tests

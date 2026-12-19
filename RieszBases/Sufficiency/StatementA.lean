@@ -1,8 +1,12 @@
-import RieszBases.Sufficiency.Geometry.Finish
-import RieszBases.Sufficiency.Subdivision.Result
-import RieszBases.Sufficiency.GraphRun.All
-import RieszBases.Sufficiency.Geometry.Families
-import RieszBases.Sufficiency.Cuts.Result
+module
+
+public import RieszBases.Sufficiency.Geometry.Finish
+public import RieszBases.Sufficiency.Subdivision.Result
+public import RieszBases.Sufficiency.GraphRun.All
+public import RieszBases.Sufficiency.Geometry.Families
+public import RieszBases.Sufficiency.Cuts.Result
+
+@[expose] public section
 
 /-!
 # Sufficiency from the geometric plan of Section 6

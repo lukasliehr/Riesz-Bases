@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Action
-import RieszBases.Necessity.Suspension.Joint
+module
+
+public import RieszBases.Necessity.Suspension.Action
+public import RieszBases.Necessity.Suspension.Joint
+
+@[expose] public section
 
 /-!
 # Product law and null slices for the two-direction suspension

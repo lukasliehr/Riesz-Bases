@@ -1,7 +1,11 @@
-import RieszBases.Sufficiency.Subdivision.Tile
-import RieszBases.Sufficiency.Cuts.Boxes
-import RieszBases.Sufficiency.Geometry.Counting
-import RieszBases.Sufficiency.Geometry.Incidence
+module
+
+public import RieszBases.Sufficiency.Subdivision.Tile
+public import RieszBases.Sufficiency.Cuts.Boxes
+public import RieszBases.Sufficiency.Geometry.Counting
+public import RieszBases.Sufficiency.Geometry.Incidence
+
+@[expose] public section
 
 /-!
 # Regions cut out by coordinate tests

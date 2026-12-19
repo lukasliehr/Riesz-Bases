@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.GraphRun.Single
-import RieszBases.Sufficiency.GraphRun.Law
+module
+
+public import RieszBases.Sufficiency.GraphRun.Single
+public import RieszBases.Sufficiency.GraphRun.Law
+
+@[expose] public section
 
 open Filter Topology MeasureTheory Set
 open scoped Pointwise InnerProductSpace RealInnerProductSpace

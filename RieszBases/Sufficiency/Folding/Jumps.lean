@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Sheets
+module
+
+public import RieszBases.Sufficiency.Folding.Sheets
+
+@[expose] public section
 
 /-!
 # Signed jumps on a half-open circle

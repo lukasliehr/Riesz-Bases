@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.BoxCharge
+module
+
+public import RieszBases.Sufficiency.Geometry.BoxCharge
+
+@[expose] public section
 
 /-!
 # Translating the height criterion to the geometry of the remainders

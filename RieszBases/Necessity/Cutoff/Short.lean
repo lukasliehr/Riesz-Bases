@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Compression
+module
+
+public import RieszBases.Necessity.Cutoff.Compression
+
+@[expose] public section
 
 /-!
 # Short spectral intervals

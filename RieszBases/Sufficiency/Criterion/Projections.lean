@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Criterion.Inverse
-import RieszBases.Sufficiency.Criterion.Columns
-import RieszBases.Sufficiency.Criterion.Synthesis
+module
+
+public import RieszBases.Sufficiency.Criterion.Inverse
+public import RieszBases.Sufficiency.Criterion.Columns
+public import RieszBases.Sufficiency.Criterion.Synthesis
+
+@[expose] public section
 
 /-!
 # Projections to the grades and derivative operators

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Centers
+module
+
+public import RieszBases.Sufficiency.Geometry.Centers
+
+@[expose] public section
 
 /-!
 # Finite facet translation orbits (Lemma 6.1, Step 1)

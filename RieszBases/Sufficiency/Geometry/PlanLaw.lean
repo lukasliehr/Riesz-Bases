@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Height
+module
+
+public import RieszBases.Sufficiency.Geometry.Height
+
+@[expose] public section
 
 /-!
 # Interface between the constructions of §§5 and 6

@@ -1,6 +1,10 @@
-import RieszBases.Planar.FunHilbert
-import RieszBases.Box
-import RieszBases.Toolkit.Normalization
+module
+
+public import RieszBases.Planar.FunHilbert
+public import RieszBases.Box
+public import RieszBases.Toolkit.Normalization
+
+@[expose] public section
 
 /-!
 # Locally Bessel families and good sets

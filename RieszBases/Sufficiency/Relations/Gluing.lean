@@ -1,9 +1,13 @@
-import RieszBases.Sufficiency.Relations.Directional
-import Mathlib.Analysis.Convex.PathConnected
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.Connected.TotallyDisconnected
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.Tactic.Linarith
+module
+
+public import RieszBases.Sufficiency.Relations.Directional
+public import Mathlib.Analysis.Convex.PathConnected
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Topology.Connected.TotallyDisconnected
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Gluing Laurent division across directions

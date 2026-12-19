@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.GraphSplit.Cost
-import RieszBases.Sufficiency.Geometry.Reset
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Cost
+public import RieszBases.Sufficiency.Geometry.Reset
+
+@[expose] public section
 
 open Filter Topology MeasureTheory Set
 open scoped Pointwise InnerProductSpace RealInnerProductSpace

@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Cutoff.Reflection
-import RieszBases.Necessity.Suspension.Measure
-import RieszBases.Necessity.Suspension.Uniqueness
+module
+
+public import RieszBases.Necessity.Cutoff.Reflection
+public import RieszBases.Necessity.Suspension.Measure
+public import RieszBases.Necessity.Suspension.Uniqueness
+
+@[expose] public section
 
 /-!
 # Commutation with the joint calculus

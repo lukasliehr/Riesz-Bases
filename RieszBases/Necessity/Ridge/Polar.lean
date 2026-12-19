@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.Exchange
+module
+
+public import RieszBases.Toolkit.Exchange
+
+@[expose] public section
 
 /-!
 # Polar exchange inside a closed star algebra

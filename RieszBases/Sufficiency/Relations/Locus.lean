@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Reflection
+module
+
+public import RieszBases.Sufficiency.Relations.Reflection
+
+@[expose] public section
 
 /-!
 # The regular zero locus supplies the sampling patch

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Cost
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Cost
+
+@[expose] public section
 
 /-!
 # Cost of a mesh of parallel subtiles

@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Suspension.Action
+module
+
+public import RieszBases.Necessity.Suspension.Action
+
+@[expose] public section
 
 /-!
 # Maximal patches of simultaneous eigenfunctions

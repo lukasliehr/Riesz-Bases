@@ -1,5 +1,9 @@
-import RieszBases.Spectral.Model
-import RieszBases.RieszFamily
+module
+
+public import RieszBases.Spectral.Model
+public import RieszBases.RieszFamily
+
+@[expose] public section
 
 /-!
 # Spectral projections in the multiplication model

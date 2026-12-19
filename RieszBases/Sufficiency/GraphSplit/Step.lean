@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Exchange
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Exchange
+
+@[expose] public section
 
 /-!
 # Attaching the two small remainder rows of a single interval exchange

@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Fiber
-import RieszBases.Toolkit.Families
-import RieszBases.RieszFamily
+module
+
+public import RieszBases.Necessity.Fiber
+public import RieszBases.Toolkit.Families
+public import RieszBases.RieszFamily
+
+@[expose] public section
 
 /-!
 # A Riesz basis of characters gives the form bound

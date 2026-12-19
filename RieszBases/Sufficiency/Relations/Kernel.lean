@@ -1,8 +1,12 @@
-import RieszBases.Sufficiency.Relations.Eliminate
-import RieszBases.Sufficiency.Relations.Independence
-import Mathlib.Data.Fintype.Card
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.Ideal.Quotient.Operations
+module
+
+public import RieszBases.Sufficiency.Relations.Eliminate
+public import RieszBases.Sufficiency.Relations.Independence
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+
+@[expose] public section
 
 /-!
 # The kernel of restriction to a generic system of monomials

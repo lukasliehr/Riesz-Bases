@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Ridge.Complete
-import RieszBases.Necessity.Shape
+module
+
+public import RieszBases.Necessity.Ridge.Complete
+public import RieszBases.Necessity.Shape
+
+@[expose] public section
 
 namespace RieszBases
 

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Budget
+module
+
+public import RieszBases.Sufficiency.Subdivision.Budget
+
+@[expose] public section
 
 /-!
 # Finite assembly over the grid cells of one face

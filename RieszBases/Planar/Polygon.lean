@@ -1,6 +1,10 @@
-import RieszBases.Planar.DLStep
-import RieszBases.Planar.Peel
-import RieszBases.Convex
+module
+
+public import RieszBases.Planar.DLStep
+public import RieszBases.Planar.Peel
+public import RieszBases.Convex
+
+@[expose] public section
 
 /-!
 # Centrally symmetric polygons admit Riesz bases of exponentials

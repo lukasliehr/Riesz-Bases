@@ -1,6 +1,10 @@
-import RieszBases.Necessity.TorusTransfer
-import RieszBases.Necessity.Cones
-import RieszBases.Toolkit.Normalization
+module
+
+public import RieszBases.Necessity.TorusTransfer
+public import RieszBases.Necessity.Cones
+public import RieszBases.Toolkit.Normalization
+
+@[expose] public section
 
 /-!
 # Proposition 7.1 for the lattice, and Proposition 8.1

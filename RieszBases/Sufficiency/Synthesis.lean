@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Multiscale
-import RieszBases.Planar.LocBessel
+module
+
+public import RieszBases.Sufficiency.Multiscale
+public import RieszBases.Planar.LocBessel
+
+@[expose] public section
 
 /-!
 # From a synthesis operator to a set of frequencies

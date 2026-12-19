@@ -1,5 +1,9 @@
-import RieszBases.RieszFamily
-import RieszBases.Spectral.Calculus
+module
+
+public import RieszBases.RieszFamily
+public import RieszBases.Spectral.Calculus
+
+@[expose] public section
 
 /-!
 # Fubini as a Hilbert space equivalence
@@ -36,7 +40,7 @@ variable {α β : Type*} [MeasurableSpace α] [MeasurableSpace β]
   {μ : Measure α} {ν : Measure β} [IsFiniteMeasure μ] [IsFiniteMeasure ν]
 
 open Classical in
-private def sectionVal (f : Lp ℂ 2 (μ.prod ν)) (s : α) : Lp ℂ 2 ν :=
+def sectionVal (f : Lp ℂ 2 (μ.prod ν)) (s : α) : Lp ℂ 2 ν :=
   if h : MemLp (fun x => f (s,x)) 2 ν then h.toLp _ else 0
 
 omit [IsFiniteMeasure μ] [IsFiniteMeasure ν] in
@@ -85,7 +89,7 @@ private theorem sectionVal_sm (f : Lp ℂ 2 (μ.prod ν)) : StronglyMeasurable (
   rw [he]
   exact hg.piecewise hm measurable_const
 
-private theorem sectionVal_mem (f : Lp ℂ 2 (μ.prod ν)) : MemLp (sectionVal f) 2 μ := by
+theorem sectionVal_mem (f : Lp ℂ 2 (μ.prod ν)) : MemLp (sectionVal f) 2 μ := by
   rw [memLp_two_iff_integrable_sq_norm (sectionVal_sm f).aestronglyMeasurable]
   refine (integrable_norm_sq_Lp f).integral_prod_left.congr ?_
   filter_upwards [sectionVal_ae f] with s hs
@@ -94,16 +98,16 @@ private theorem sectionVal_mem (f : Lp ℂ 2 (μ.prod ν)) : MemLp (sectionVal f
   filter_upwards [hs] with x hx
   rw [hx]
 
-private def curryVal (f : Lp ℂ 2 (μ.prod ν)) : Lp (Lp ℂ 2 ν) 2 μ :=
+def curryVal (f : Lp ℂ 2 (μ.prod ν)) : Lp (Lp ℂ 2 ν) 2 μ :=
   (sectionVal_mem f).toLp _
 
-private theorem curryVal_ae (f : Lp ℂ 2 (μ.prod ν)) :
+theorem curryVal_ae (f : Lp ℂ 2 (μ.prod ν)) :
     ∀ᵐ s ∂μ, (curryVal f s : β → ℂ) =ᵐ[ν] fun x => f (s,x) := by
   filter_upwards [(sectionVal_mem f).coeFn_toLp, sectionVal_ae f] with s h₁ h₂
   rw [curryVal, h₁]
   exact h₂
 
-private theorem curryVal_inner (f g : Lp ℂ 2 (μ.prod ν)) :
+theorem curryVal_inner (f g : Lp ℂ 2 (μ.prod ν)) :
     ⟪curryVal f,curryVal g⟫_ℂ = ⟪f,g⟫_ℂ := by
   rw [L2.inner_def, L2.inner_def, integral_prod _ (L2.integrable_inner f g)]
   refine integral_congr_ae ?_
@@ -113,7 +117,7 @@ private theorem curryVal_inner (f g : Lp ℂ 2 (μ.prod ν)) :
   filter_upwards [hs,ht] with x h₁ h₂
   rw [h₁,h₂]
 
-private def curryIso (μ : Measure α) (ν : Measure β) [IsFiniteMeasure μ] [IsFiniteMeasure ν]
+def curryIso (μ : Measure α) (ν : Measure β) [IsFiniteMeasure μ] [IsFiniteMeasure ν]
     [TopologicalSpace.SeparableSpace (Lp ℂ 2 ν)] :
     Lp ℂ 2 (μ.prod ν) →ₗᵢ[ℂ] Lp (Lp ℂ 2 ν) 2 μ where
   toFun := curryVal
@@ -139,7 +143,7 @@ private def curryIso (μ : Measure α) (ν : Measure β) [IsFiniteMeasure μ] [I
     exact (norm_sq_eq_re_inner (𝕜 := ℂ) (curryVal x)).trans
       ((congrArg RCLike.re (curryVal_inner x x)).trans (norm_sq_eq_re_inner (𝕜 := ℂ) x).symm)
 
-private theorem curryIso_surjective : Function.Surjective (curryIso μ ν) := by
+theorem curryIso_surjective : Function.Surjective (curryIso μ ν) := by
   let T := curryIso μ ν
   refine Lp.induction (by norm_num) (fun g => g ∈ range T) ?_ ?_ T.isometry.isClosedEmbedding.isClosed_range
   · intro y U hU hμU

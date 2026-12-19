@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Kernel
+module
+
+public import RieszBases.Sufficiency.Relations.Kernel
+
+@[expose] public section
 
 /-!
 # The ideal detected by a single Laurent derivation

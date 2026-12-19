@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Geometry.Windows
-import RieszBases.Sufficiency.Geometry.Orbits
-import RieszBases.Sufficiency.Geometry.BoxCharge
+module
+
+public import RieszBases.Sufficiency.Geometry.Windows
+public import RieszBases.Sufficiency.Geometry.Orbits
+public import RieszBases.Sufficiency.Geometry.BoxCharge
+
+@[expose] public section
 
 /-!
 # Box data for Proposition 6.2

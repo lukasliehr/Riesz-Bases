@@ -1,4 +1,8 @@
-import RieszBases.Necessity.TwistedTest
+module
+
+public import RieszBases.Necessity.TwistedTest
+
+@[expose] public section
 
 /-!
 # Spectral measures of elementary vectors for the twisted representation

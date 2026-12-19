@@ -1,0 +1,66 @@
+version: "v0.4"
+
+project:
+  name: "Characterization of convex sets admitting a Riesz basis of exponentials"
+  description: >-
+    A Lean 4 formalization of the following theorem. Let d ≥ 1 and let K be a
+    convex subset of ℝ^d of positive Lebesgue measure. Then K admits a Riesz
+    basis of exponentials if and only if the closure of K is a centrally
+    symmetric polytope whose facets are centrally symmetric. Here K is said to
+    admit a Riesz basis of exponentials if there exists a countable set Λ in
+    ℝ^d such that the functions exp(2πi⟨ξ,x⟩) with ξ in Λ form a Riesz basis
+    of L²(K). A facet is a face of dimension d − 1, and there is no symmetry
+    requirement on faces of lower dimension.
+  authors:
+    - "Jorge Antezana"
+    - "Lukas Liehr"
+    - "Joaquim Ortega-Cerdà"
+    - "Mitchell A. Taylor"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Lukas Liehr"
+
+classification:
+  arxiv: ["math.CA", "math.FA"]
+  msc2020: ["42C15", "42B10", "52B11"]
+
+sources:
+  - title: "Characterization of convex sets admitting a Riesz basis of exponentials"
+    relationship: "formalizes"
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra"]
+      framework: "Codex"
+      tool_setup: >-
+        The agent wrote the Lean proof of the theorem. This is the library
+        RieszBases.
+    - method: "agent"
+      models: ["Claude Fable 5.2"]
+      framework: "Claude Code"
+      tool_setup: >-
+        December 2026. The agent ported all files to the module system. This
+        needed one further import, the removal of the modifier private from 18
+        declarations and the modifier meta in the axiom audit, and it did not
+        change the definitions and the statement of Challenge.lean. The agent
+        derived Challenge.lean and Solution.lean from the two statement files
+        of the main branch, replaced the import of all of Mathlib in
+        Challenge.lean by five Mathlib modules, and prepared comparator.json
+        and a draft of this file.
+  notes: >-
+    The Lean code was written by the AI agents listed above, which worked as
+    coding agents under the direction of the authors. The authors decided
+    which statement is formalized and checked the statement of Challenge.lean,
+    see review.notes.
+
+review:
+  status: "author-verified"
+  notes: >-
+    The authors compared the definitions and the theorem statement of
+    Challenge.lean with the theorem of the source. They did not read the Lean
+    proof line by line. The correctness of the proof rests on the Lean kernel:
+    the project contains no sorry outside Challenge.lean, and Comparator
+    accepts Solution.lean against Challenge.lean with the axioms propext,
+    Classical.choice and Quot.sound only. No review by anyone outside the
+    author team took place.

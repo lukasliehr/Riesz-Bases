@@ -1,4 +1,8 @@
-import RieszBases.Spectral.Herglotz
+module
+
+public import RieszBases.Spectral.Herglotz
+
+@[expose] public section
 
 /-!
 # Invariant probability measures for actions of `ℤ^d` (Krylov–Bogolyubov)

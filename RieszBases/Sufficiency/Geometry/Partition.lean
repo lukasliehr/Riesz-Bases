@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Assembly
+module
+
+public import RieszBases.Sufficiency.Geometry.Assembly
+
+@[expose] public section
 
 /-!
 # The two counts of the translated cells

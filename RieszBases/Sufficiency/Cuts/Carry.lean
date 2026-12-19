@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Pivots
+module
+
+public import RieszBases.Sufficiency.Cuts.Pivots
+
+@[expose] public section
 
 /-!
 # Prepending a simple step

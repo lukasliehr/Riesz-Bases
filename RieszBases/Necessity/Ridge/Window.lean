@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Ridge.Regular
-import RieszBases.Necessity.Ridge.Telescope
-import RieszBases.Necessity.Ridge.Assemble
+module
+
+public import RieszBases.Necessity.Ridge.Regular
+public import RieszBases.Necessity.Ridge.Telescope
+public import RieszBases.Necessity.Ridge.Assemble
+
+@[expose] public section
 
 /-!
 # Bounded interval words and the transverse test

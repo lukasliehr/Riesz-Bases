@@ -1,4 +1,8 @@
-import RieszBases.Spectral.Herglotz
+module
+
+public import RieszBases.Spectral.Herglotz
+
+@[expose] public section
 
 /-!
 # The multiplication model of a unitary representation of `ℤ^d`

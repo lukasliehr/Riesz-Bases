@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Cutoff.Corner
-import RieszBases.Necessity.Suspension.Commute
-import RieszBases.Necessity.Suspension.Word
+module
+
+public import RieszBases.Necessity.Cutoff.Corner
+public import RieszBases.Necessity.Suspension.Commute
+public import RieszBases.Necessity.Suspension.Word
+
+@[expose] public section
 
 /-!
 # The operator words belong to the commutant of the joint right action

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.Monomials
+module
+
+public import RieszBases.Sufficiency.Relations.Monomials
+
+@[expose] public section
 
 /-!
 # Elimination of two coefficients in the Laurent ideal

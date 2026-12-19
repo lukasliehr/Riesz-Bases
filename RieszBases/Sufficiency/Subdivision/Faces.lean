@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Chart
-import RieszBases.Sufficiency.Subdivision.Tile
+module
+
+public import RieszBases.Sufficiency.Subdivision.Chart
+public import RieszBases.Sufficiency.Subdivision.Tile
+
+@[expose] public section
 
 /-!
 # Faces described by their active constraints

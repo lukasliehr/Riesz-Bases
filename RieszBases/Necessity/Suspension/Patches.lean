@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Factor
-import RieszBases.Necessity.Suspension.Vacuum
+module
+
+public import RieszBases.Necessity.Suspension.Factor
+public import RieszBases.Necessity.Suspension.Vacuum
+
+@[expose] public section
 
 /-!
 # Line and point factors, supports and products
@@ -29,7 +33,7 @@ def linePatch (v : E^2) (a : ℝ) :
     D.Patch (fun t : ℝ => t • v) (fun t => Cutoff.phase (t*a)) :=
   (D.exists_patch _ _ fun _ => Cutoff.phase_norm _).some
 
-private def constantPatch : D.Patch id (fun v => e v (0 : E^2)) where
+def constantPatch : D.Patch id (fun v => e v (0 : E^2)) where
   g := 1
   meas := measurable_one
   unit _ := Or.inr norm_one

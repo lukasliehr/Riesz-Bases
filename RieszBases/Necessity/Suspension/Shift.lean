@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Suspension.Carry
-import RieszBases.Necessity.Suspension.Joint
-import RieszBases.Necessity.Cutoff.Model
+module
+
+public import RieszBases.Necessity.Suspension.Carry
+public import RieszBases.Necessity.Suspension.Joint
+public import RieszBases.Necessity.Cutoff.Model
+
+@[expose] public section
 
 /-!
 # Continuous shifts in the multiplication model

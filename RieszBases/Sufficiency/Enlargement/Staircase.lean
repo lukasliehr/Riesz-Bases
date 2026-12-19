@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Faces
+module
+
+public import RieszBases.Sufficiency.Enlargement.Faces
+
+@[expose] public section
 
 /-!
 # Finite staircases on a reached side

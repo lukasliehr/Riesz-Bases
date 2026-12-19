@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Combine
-import RieszBases.Sufficiency.Subdivision.Refine
+module
+
+public import RieszBases.Sufficiency.Subdivision.Combine
+public import RieszBases.Sufficiency.Subdivision.Refine
+
+@[expose] public section
 
 /-!
 # Proposition 6.2

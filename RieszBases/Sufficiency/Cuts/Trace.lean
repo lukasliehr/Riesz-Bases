@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Cuts.Boxes
-import RieszBases.Sufficiency.Criterion.Patterns
+module
+
+public import RieszBases.Sufficiency.Cuts.Boxes
+public import RieszBases.Sufficiency.Criterion.Patterns
+
+@[expose] public section
 
 /-!
 # Simple steps in the coordinate charts

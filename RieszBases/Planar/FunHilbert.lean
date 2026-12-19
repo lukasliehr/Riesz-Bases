@@ -1,4 +1,8 @@
-import RieszBases.Toolkit.PaleyWiener
+module
+
+public import RieszBases.Toolkit.PaleyWiener
+
+@[expose] public section
 
 /-!
 # Hilbert space facts in function form

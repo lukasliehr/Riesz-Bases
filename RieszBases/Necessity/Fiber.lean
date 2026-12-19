@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Hull
-import RieszBases.Spectral.Calculus
+module
+
+public import RieszBases.Necessity.Hull
+public import RieszBases.Spectral.Calculus
+
+@[expose] public section
 
 /-!
 # The fiber estimate (Proposition 7.1 for the group `ℤ^d`)

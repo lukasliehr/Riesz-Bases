@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Relative
+module
+
+public import RieszBases.Necessity.Cutoff.Relative
+
+@[expose] public section
 
 /-!
 # Uniform gauge balls and integrated actions

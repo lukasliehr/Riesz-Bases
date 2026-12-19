@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Criterion.Lattice
-import RieszBases.Sufficiency.Criterion.Rank
+module
+
+public import RieszBases.Sufficiency.Criterion.Lattice
+public import RieszBases.Sufficiency.Criterion.Rank
+
+@[expose] public section
 
 /-!
 # Measurability and finiteness of the fibre patterns

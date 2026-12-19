@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Codimension
-import RieszBases.Sufficiency.Subdivision.Form
+module
+
+public import RieszBases.Sufficiency.Subdivision.Codimension
+public import RieszBases.Sufficiency.Subdivision.Form
+
+@[expose] public section
 
 /-!
 # Graph boxes from the last-dimensional faces

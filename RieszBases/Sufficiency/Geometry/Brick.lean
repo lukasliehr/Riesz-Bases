@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Counting
+module
+
+public import RieszBases.Sufficiency.Geometry.Counting
+
+@[expose] public section
 
 /-!
 # Closed coordinate boxes and their interiors

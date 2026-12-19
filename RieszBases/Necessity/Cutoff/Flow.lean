@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Transfer
+module
+
+public import RieszBases.Necessity.Cutoff.Transfer
+
+@[expose] public section
 
 /-!
 # Phase shifts and the spectral calculus used by the stationary form

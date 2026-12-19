@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Positions
+module
+
+public import RieszBases.Sufficiency.Enlargement.Positions
+
+@[expose] public section
 
 /-!
 # Translated remainders for the first block

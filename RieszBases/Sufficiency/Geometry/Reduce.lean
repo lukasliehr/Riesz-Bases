@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Geometry.Windows
-import RieszBases.Sufficiency.Criterion.Result
+module
+
+public import RieszBases.Sufficiency.Geometry.Windows
+public import RieszBases.Sufficiency.Criterion.Result
+
+@[expose] public section
 
 /-!
 # Reduction to admissible steps for normalized polytopes

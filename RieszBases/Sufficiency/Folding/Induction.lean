@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Folding.Combine
+module
+
+public import RieszBases.Sufficiency.Folding.Combine
+
+@[expose] public section
 
 /-!
 # Induction on the total number of first-coordinate jumps

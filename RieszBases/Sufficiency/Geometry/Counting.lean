@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.BoxCharge
+module
+
+public import RieszBases.Sufficiency.Geometry.BoxCharge
+
+@[expose] public section
 
 /-!
 # Additivity of the counting identities

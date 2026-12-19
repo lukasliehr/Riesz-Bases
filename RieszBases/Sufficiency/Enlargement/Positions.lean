@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Rounding
+module
+
+public import RieszBases.Sufficiency.Enlargement.Rounding
+
+@[expose] public section
 
 /-!
 # The nested positions for the Q sequence

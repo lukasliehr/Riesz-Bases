@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Symmetric
+module
+
+public import RieszBases.Necessity.Symmetric
+
+@[expose] public section
 
 /-!
 # From a ridge inequality to symmetry of every facet

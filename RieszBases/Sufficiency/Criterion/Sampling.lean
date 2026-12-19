@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Evaluation
-import RieszBases.Sufficiency.Criterion.Steps
+module
+
+public import RieszBases.Sufficiency.Evaluation
+public import RieszBases.Sufficiency.Criterion.Steps
+
+@[expose] public section
 
 /-!
 # Simultaneous sampling using finite joint nonvanishing

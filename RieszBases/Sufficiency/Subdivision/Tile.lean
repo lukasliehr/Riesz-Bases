@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Defs
+module
+
+public import RieszBases.Sufficiency.Subdivision.Defs
+
+@[expose] public section
 
 /-!
 # Closed coordinate boxes and their relative placement

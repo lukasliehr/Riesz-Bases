@@ -1,6 +1,10 @@
-import RieszBases.Sufficiency.Folding.Rotate
-import RieszBases.Sufficiency.Folding.Cap
-import RieszBases.Sufficiency.Folding.Line
+module
+
+public import RieszBases.Sufficiency.Folding.Rotate
+public import RieszBases.Sufficiency.Folding.Cap
+public import RieszBases.Sufficiency.Folding.Line
+
+@[expose] public section
 
 /-!
 # Terminal cases and the one-dimensional theorem

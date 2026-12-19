@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.Integral
+module
+
+public import RieszBases.Necessity.Cutoff.Integral
+
+@[expose] public section
 
 /-!
 # Smooth averages of shifted intervals

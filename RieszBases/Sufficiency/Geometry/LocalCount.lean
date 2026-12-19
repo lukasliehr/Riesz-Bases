@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Geometry.Incidence
+module
+
+public import RieszBases.Sufficiency.Geometry.Incidence
+
+@[expose] public section
 
 /-!
 # Local constancy of the translated count

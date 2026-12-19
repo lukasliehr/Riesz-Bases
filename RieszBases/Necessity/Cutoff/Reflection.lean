@@ -1,5 +1,9 @@
-import RieszBases.Necessity.Suspension.Vacuum
-import RieszBases.Necessity.Twisted
+module
+
+public import RieszBases.Necessity.Suspension.Vacuum
+public import RieszBases.Necessity.Twisted
+
+@[expose] public section
 
 /-!
 # Reflection and the right operators in the suspension

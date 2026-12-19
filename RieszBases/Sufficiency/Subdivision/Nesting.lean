@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Subdivision.Form
+module
+
+public import RieszBases.Sufficiency.Subdivision.Form
+
+@[expose] public section
 
 /-!
 # Translating consecutive boxes over the same mesh

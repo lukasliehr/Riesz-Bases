@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Relations.JetKernel
+module
+
+public import RieszBases.Sufficiency.Relations.JetKernel
+
+@[expose] public section
 
 /-!
 # Choosing a separating tangent direction

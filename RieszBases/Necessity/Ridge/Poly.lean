@@ -1,5 +1,9 @@
-import RieszBases.Geometry.Minkowski
-import RieszBases.Necessity.Ridge.Region
+module
+
+public import RieszBases.Geometry.Minkowski
+public import RieszBases.Necessity.Ridge.Region
+
+@[expose] public section
 
 /-!
 # A finite list of inequalities for a translated small polytope

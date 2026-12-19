@@ -1,4 +1,8 @@
-import RieszBases.Necessity.Cutoff.TestDensity
+module
+
+public import RieszBases.Necessity.Cutoff.TestDensity
+
+@[expose] public section
 
 /-!
 # Reduction to product tests

@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphSplit.Height
+module
+
+public import RieszBases.Sufficiency.GraphSplit.Height
+
+@[expose] public section
 
 /-!
 # Thin bands about the graph

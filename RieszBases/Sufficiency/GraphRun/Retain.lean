@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.GraphRun.Window
+module
+
+public import RieszBases.Sufficiency.GraphRun.Window
+
+@[expose] public section
 
 open Filter Topology MeasureTheory Set
 open scoped Pointwise InnerProductSpace RealInnerProductSpace

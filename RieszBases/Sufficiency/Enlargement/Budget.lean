@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Enlargement.Windows
+module
+
+public import RieszBases.Sufficiency.Enlargement.Windows
+
+@[expose] public section
 
 /-!
 # Cost of the enlarged tile sequence

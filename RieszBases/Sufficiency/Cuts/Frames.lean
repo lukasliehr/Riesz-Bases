@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Group
+module
+
+public import RieszBases.Sufficiency.Cuts.Group
+
+@[expose] public section
 
 /-!
 # All orientations and the final trimming

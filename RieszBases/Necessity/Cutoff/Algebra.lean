@@ -1,6 +1,10 @@
-import RieszBases.Necessity.Cutoff.Reflection
-import RieszBases.Necessity.Suspension.Factor
-import RieszBases.Necessity.Suspension.Vacuum
+module
+
+public import RieszBases.Necessity.Cutoff.Reflection
+public import RieszBases.Necessity.Suspension.Factor
+public import RieszBases.Necessity.Suspension.Vacuum
+
+@[expose] public section
 
 /-!
 # The tracial algebra of the suspension

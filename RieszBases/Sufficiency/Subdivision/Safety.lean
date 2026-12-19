@@ -1,5 +1,9 @@
-import RieszBases.Sufficiency.Subdivision.Cells
-import RieszBases.Sufficiency.Subdivision.Mesh
+module
+
+public import RieszBases.Sufficiency.Subdivision.Cells
+public import RieszBases.Sufficiency.Subdivision.Mesh
+
+@[expose] public section
 
 /-!
 # Uniform smallness on the lifted cell

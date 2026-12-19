@@ -1,4 +1,8 @@
-import RieszBases.Sufficiency.Cuts.Write
+module
+
+public import RieszBases.Sufficiency.Cuts.Write
+
+@[expose] public section
 
 /-!
 # Lattice placement of the test windows
