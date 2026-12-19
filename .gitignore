@@ -1,0 +1,14 @@
+.lake/
+*.olean
+*.ilean
+*.trace
+*.log
+.DS_Store
+
+# Manuscript sources and typesetting output are kept outside the Lean project.
+*.tex
+*.pdf
+*.aux
+*.out
+*.toc
+*.synctex.gz
