@@ -1,4 +1,4 @@
-# Convex sets admitting a Riesz basis of exponentials
+# Characterization of convex sets admitting a Riesz basis of exponentials
 
 This repository contains the Lean 4 formalization of the following theorem:
 
