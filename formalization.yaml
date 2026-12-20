@@ -26,7 +26,19 @@ classification:
 
 sources:
   - title: "Characterization of convex sets admitting a Riesz basis of exponentials"
+    type: "paper"
+    authors:
+      - "Jorge Antezana"
+      - "Lukas Liehr"
+      - "Joaquim Ortega-Cerdà"
+      - "Mitchell A. Taylor"
     relationship: "formalizes"
+    note: >-
+      Unpublished manuscript of 2026 by the four authors of this
+      formalization. The formalized theorem is the main theorem of the
+      manuscript, and project.description and the README of the repository
+      state it in full. The manuscript is not public yet, so readers cannot
+      consult it at present. The authors plan to post it on arXiv.
 
 automation:
   methods:
