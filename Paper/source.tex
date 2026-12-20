@@ -1,0 +1,69 @@
+\documentclass[reqno,a4paper,12pt]{amsart}
+
+\usepackage[margin=1in]{geometry}
+
+\numberwithin{equation}{section}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amsthm, amssymb, amsfonts}
+\usepackage{mathtools}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+% Only equations referenced via \eqref get printed numbers.
+\mathtoolsset{showonlyrefs}
+
+\newtheorem{definition}{Definition}[section]
+\newtheorem{theorem}[definition]{Theorem}
+
+\def\R{{\mathbb R}}
+
+% Name of a theorem in the Lean formalization.
+\newcommand{\lean}[1]{\textcolor{blue}{\texttt{#1}}}
+
+%==========================
+%==========================
+%==========================
+
+\begin{document}
+
+\title[Exponential Riesz bases on convex sets]{Convex sets admitting a Riesz basis of exponentials}
+
+\author{Jorge Antezana}
+\author{Lukas Liehr}
+\author{Joaquim Ortega-Cerd\`a}
+\author{Mitchell A. Taylor}
+
+\date{December 20, 2026}
+\subjclass[2020]{42C15, 46L10, 52B11}
+\keywords{Riesz basis, exponential system, convex polytope, central symmetry}
+
+\begin{abstract}
+We prove that a convex set of positive measure in $\R^d$ admits a Riesz basis of exponentials if and only if its closure is a centrally symmetric polytope with centrally symmetric facets.
+\end{abstract}
+
+\maketitle
+
+\section{Main result}
+
+For $\lambda \in \R^d$ let $e_\lambda(x) = e^{2\pi i \lambda \cdot x}$, where $\lambda \cdot x$ denotes the Euclidean inner product of $\lambda$ and $x \in \R^d$. Let $K \subset \R^d$ be a measurable set of positive Lebesgue measure, let $L^2(K)$ be the space of complex-valued square-integrable functions on $K$ with respect to the Lebesgue measure, and let $\Lambda \subset \R^d$ be countable. The system $\{ e_\lambda \}_{\lambda \in \Lambda}$ is called a Riesz basis of exponentials for $L^2(K)$ if the functions $e_\lambda$, $\lambda \in \Lambda$, belong to $L^2(K)$, if their linear span is dense in $L^2(K)$ and if there exist constants $0<\alpha \leq \beta < \infty$ such that
+$$
+\alpha \sum_{\lambda \in \Lambda} |c_\lambda|^2 \leq \Big\| \sum_{\lambda \in \Lambda} c_\lambda e_\lambda \Big\|_{L^2(K)}^2 \leq \beta \sum_{\lambda \in \Lambda} |c_\lambda|^2
+$$
+for all finitely supported sequences $(c_\lambda)_{\lambda \in \Lambda}$ of complex numbers. We say that $K$ admits a Riesz basis of exponentials if there exists a countable set $\Lambda \subset \R^d$ such that $\{ e_\lambda \}_{\lambda \in \Lambda}$ is a Riesz basis of exponentials for $L^2(K)$.
+
+A polytope is the convex hull of finitely many points in $\R^d$. A face of a nonempty polytope $P \subset \R^d$ is a set of the form
+$$
+\{ x \in P : u \cdot x = \max_{y \in P} u \cdot y \}, \quad u \in \R^d.
+$$
+The dimension of a face is the dimension of its affine hull, and a facet of $P$ is a face of dimension $d-1$. Finally, a set $S \subset \R^d$ is called centrally symmetric if there exists $c \in \R^d$ such that $2c-x \in S$ for every $x \in S$. In this case, we call $c$ a center of symmetry of $S$.
+
+The following theorem characterizes the convex sets that admit a Riesz basis of exponentials.
+
+\begin{theorem}[\lean{MainResult}]\label{thm:main}
+Let $d \geq 1$ and let $K \subset \R^d$ be a convex set of positive measure. Then $K$ admits a Riesz basis of exponentials if and only if the closure of $K$ is a centrally symmetric polytope whose facets are centrally symmetric.
+\end{theorem}
+
+The center of symmetry may depend on the facet, and no symmetry is assumed for faces of dimension at most $d-2$.
+
+\end{document}

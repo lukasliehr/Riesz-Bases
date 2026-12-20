@@ -25,20 +25,23 @@ classification:
   msc2020: ["42C15", "42B10", "52B11"]
 
 sources:
-  - title: "Characterization of convex sets admitting a Riesz basis of exponentials"
+  - title: "Convex sets admitting a Riesz basis of exponentials"
     type: "paper"
     authors:
       - "Jorge Antezana"
       - "Lukas Liehr"
       - "Joaquim Ortega-Cerdà"
       - "Mitchell A. Taylor"
+    id: "Paper/source.pdf"
+    location: "Theorem 1.1, stated in Paper/source.pdf of this repository"
     relationship: "formalizes"
     note: >-
-      Unpublished manuscript of 2026 by the four authors of this
-      formalization. The formalized theorem is the main theorem of the
-      manuscript, and project.description and the README of the repository
-      state it in full. The manuscript is not public yet, so readers cannot
-      consult it at present. The authors plan to post it on arXiv.
+      Unpublished manuscript of December 2026 by the four authors of this
+      formalization. The files Paper/source.pdf and Paper/source.tex of this
+      repository give the title, the abstract and the main theorem of the
+      manuscript, which is Theorem 1.1, together with the definitions that
+      its statement uses. They contain no proofs. The full manuscript is not
+      public yet, and the authors plan to post it on arXiv.
 
 automation:
   methods:
@@ -70,8 +73,9 @@ review:
   status: "author-verified"
   notes: >-
     The authors compared the definitions and the theorem statement of
-    Challenge.lean with the theorem of the source. They did not read the Lean
-    proof line by line. The correctness of the proof rests on the Lean kernel:
+    Challenge.lean with Theorem 1.1 of the source, which Paper/source.pdf
+    states together with its definitions. They did not read the Lean proof
+    line by line. The correctness of the proof rests on the Lean kernel:
     the project contains no sorry outside Challenge.lean, and Comparator
     accepts Solution.lean against Challenge.lean with the axioms propext,
     Classical.choice and Quot.sound only. No review by anyone outside the
