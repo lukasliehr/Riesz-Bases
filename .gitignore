@@ -5,10 +5,13 @@
 *.log
 .DS_Store
 
-# Manuscript sources and typesetting output are kept outside the Lean project.
+# Manuscript sources and typesetting output are kept outside the Lean project,
+# except for the statement of the main theorem in Paper/.
 *.tex
 *.pdf
 *.aux
 *.out
 *.toc
 *.synctex.gz
+!Paper/source.tex
+!Paper/source.pdf
